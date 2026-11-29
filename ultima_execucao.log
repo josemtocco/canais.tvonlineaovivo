@@ -1,6 +1,6 @@
 ==========================================================================
  TV ONLINE AO VIVO -> M3U para SS IPTV
- Inicio: 28/11/2026 20:04:57
+ Inicio: 29/11/2026 07:29:10
 ==========================================================================
 
 [1/5] Lendo as categorias do site...
@@ -55,8 +55,8 @@ Categorias encontradas no site: 37
 
 [4/5] Testando se os links estao tocando...
 
-   TOCANDO ............ 73
-   NAO TOCANDO ........ 44  (contam falha)
+   TOCANDO ............ 75
+   NAO TOCANDO ........ 42  (contam falha)
    YOUTUBE/EMBED ...... 7  (nao tocam no SS IPTV, ignorados)
 
    --- canais OK ---
@@ -105,10 +105,13 @@ Categorias encontradas no site: 37
      [OK]   Telesur                                    https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/pl
      [OK]   Telesur English                            https://mblenmain01.telesur.ultrabase.net/mblivev3/hd/play
      [OK]   Televisora de Oriente                      https://cloud.fastchannel.es/manifiest/hls/prog9/tvo.m3u8
+     [OK]   TRT                                        https://vcp12.myplaytv.com/trt/trt/playlist.m3u8
      [OK]   TV Aldeia                                  https://stmv1.samcast.com.br/giovane7843/giovane7843/playl
      [OK]   TV Arapuan                                 https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_
+     [OK]   TV Brasil Oeste                            https://5ad482a77183d.streamlock.net/operacaotbomt.com/ope
      [OK]   TV Brusque                                 https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.
      [OK]   TV Câmara                                  https://stream3.camara.gov.br/tv1/manifest.m3u8
+     [OK]   TV CRET                                    https://radiocret.net:8082/hls/tvcret.m3u8
      [OK]   TV Curuça                                  https://stmv1.srvif.com/tvcurucasp/tvcurucasp/playlist.m3u
      [OK]   TVE RS                                     https://streaming.procergs.com.br:8443/tve/stve/playlist.m
      [OK]   TV Getsemani                               https://serversv.com:8080/hls/tvgetsemani.m3u8
@@ -130,7 +133,6 @@ Categorias encontradas no site: 37
      [OK]   UMA TV                                     https://umatv.nuvemplay.live/hls/stream.m3u8
      [OK]   UN24                                       https://59d39900ebfb8.streamlock.net/untv-720/untv-720/pla
      [OK]   UNISUL TV                                  https://sitetv.brasilstream.com.br/hls/sitetv/index.m3u8?t
-     [OK]   UniTV                                      https://vcp6.myplaytv.com/unitv/unitv/playlist.m3u8
      [OK]   Vale TV                                    https://59d39900ebfb8.streamlock.net/valetv_480/valetv_480
      [OK]   Venevision Internacional                   https://vod2live.univtec.com/manifest/4c41c0d8-e2e4-43cc-b
 
@@ -166,16 +168,13 @@ Categorias encontradas no site: 37
      [--]   TAM TV                                     parado         erro_rede
      [--]   Tigo Sports                                parado         erro_rede
      [--]   TNO Radio                                  parado         http_403
-     [--]   TRT                                        parado         http_404
-     [--]   TV A Folha                                 parado         http_404
+     [--]   TV A Folha                                 parado         sem_segmentos
      [--]   TV ALERJ                                   parado         nao_e_m3u8
      [--]   TV Aparecida                               parado         nao_e_m3u8
      [--]   TV Assembleia Minas Gerais                 parado         nao_e_m3u8
-     [--]   TV Brasil Oeste                            parado         http_403
      [--]   TVCa                                       parado         erro_rede
      [--]   TV Câmara Porto Alegre                     parado         nao_e_m3u8
      [--]   TV Canção Nova                             parado         nao_e_m3u8
-     [--]   TV CRET                                    parado         http_404
      [--]   TV do Povo                                 parado         http_403
      [--]   TV Encontro das Aguas                      parado         http_403
      [--]   TV Justiça                                 parado         nao_e_m3u8
@@ -184,22 +183,21 @@ Categorias encontradas no site: 37
      [--]   TV Notícia                                 parado         nao_e_m3u8
      [--]   TV Paraense                                parado         http_404
      [--]   TV Sul de Minas                            parado         http_404
-     [--]   TV Thathi SBT                              parado         nao_e_m3u8
+     [--]   TV Thathi SBT                              parado         http_429
+     [--]   UniTV                                      parado         http_404
      [--]   WOW TV                                     parado         nao_e_m3u8
 
 [5/5] Reconciliando com a lista anterior...
-     ~ AGUARDANDO TV Brasil Oeste  (falha 1/6)
-     ~ AGUARDANDO Somos TV  (falha 1/6)
-     ~ AGUARDANDO Anzoategui TV  (falha 1/6)
-     ~ AGUARDANDO TRT  (falha 1/6)
-     ~ AGUARDANDO TV CRET  (falha 1/6)
-     ~ AGUARDANDO Canal 10  (falha 2/6)
+     ~ AGUARDANDO UniTV  (falha 1/6)
+     ~ AGUARDANDO Somos TV  (falha 2/6)
+     ~ AGUARDANDO Anzoategui TV  (falha 2/6)
+     ~ AGUARDANDO Canal 10  (falha 3/6)
 
 ==========================================================================
  LISTA GERADA: tvonlineaovivo.m3u
  Canais na lista .......... 79
  Novos .................... 0
- Mantidos ................. 73
+ Mantidos ................. 75
  Removidos (6 falhas) ..... 0
 
  Canais por categoria:
@@ -213,10 +211,10 @@ Categorias encontradas no site: 37
    Religioso El Salvador  5
    Animação Brasil        2
    Educação Brasil        2
-   Geral                  2
    Legislativo            2
    Música                 2
    Notícias Venezuela     2
+   Geral                  2
    Clássicos Brasil       1
    Séries Brasil          1
    Cultura                1
@@ -226,5 +224,5 @@ Categorias encontradas no site: 37
    Estilo de Vida         1
    Religioso Venezuela    1
 
- Tempo total: 141.0s
+ Tempo total: 138.6s
 ==========================================================================
