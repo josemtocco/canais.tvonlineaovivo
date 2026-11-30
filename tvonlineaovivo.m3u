@@ -1,5 +1,5 @@
 #EXTM3U
-#PLAYLIST:TV Online Ao Vivo — atualizado em 29/11/2026 20:34
+#PLAYLIST:TV Online Ao Vivo — atualizado em 30/11/2026 08:27
 #EXTINF:-1 tvg-id="Canal10" tvg-name="Canal 10" tvg-logo="" group-title="Geral" content-type="video",Canal 10
 https://5ca3e84a76d30.streamlock.net/tves/videotves/playlist.m3u8
 #EXTINF:-1 tvg-id="Unitv" tvg-name="UniTV" tvg-logo="" group-title="Geral" content-type="video",UniTV
@@ -98,6 +98,8 @@ https://vod2live.univtec.com/manifest/89290956-94ab-4950-accb-a54bbd7e176f.m3u8
 https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
 #EXTINF:-1 tvg-id="Geekdot" tvg-name="Geekdot" tvg-logo="" group-title="Animação Brasil" content-type="video",Geekdot
 https://stream.ichibantv.com:3764/hybrid/play.m3u8
+#EXTINF:-1 tvg-id="Istv" tvg-name="ISTV" tvg-logo="" group-title="Animação Brasil" content-type="video",ISTV
+https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8
 #EXTINF:-1 tvg-id="Record" tvg-name="Record" tvg-logo="" group-title="Animação Brasil" content-type="video",Record
 https://cdn.live.br1.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/playlist.m3u8
 #EXTINF:-1 tvg-id="Btatv" tvg-name="BTA TV" tvg-logo="" group-title="Música" content-type="video",BTA TV
@@ -148,8 +150,6 @@ https://app.tvufop.com.br/hls/tvufop.m3u8
 https://sitetv.brasilstream.com.br/hls/sitetv/index.m3u8?token=
 #EXTINF:-1 tvg-id="Canaleducao" tvg-name="Canal Educação" tvg-logo="" group-title="Educação Brasil" content-type="video",Canal Educação
 https://canaleducacao-stream.ebc.com.br/index.m3u8
-#EXTINF:-1 tvg-id="Istv" tvg-name="ISTV" tvg-logo="" group-title="Educação Brasil" content-type="video",ISTV
-https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8
 #EXTINF:-1 tvg-id="Legislativeassemblyofelsalvador" tvg-name="Legislative Assembly of El Salvador" tvg-logo="" group-title="Legislativo" content-type="video",Legislative Assembly of El Salvador
 https://streaming.asamblea.gob.sv/hls/plenariahd.m3u8
 #EXTINF:-1 tvg-id="Tvcmara" tvg-name="TV Câmara" tvg-logo="" group-title="Legislativo" content-type="video",TV Câmara

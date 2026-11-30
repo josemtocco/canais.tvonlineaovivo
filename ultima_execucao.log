@@ -1,6 +1,6 @@
 ==========================================================================
  TV ONLINE AO VIVO -> M3U para SS IPTV
- Inicio: 29/11/2026 20:32:31
+ Inicio: 30/11/2026 08:25:28
 ==========================================================================
 
 [1/5] Lendo as categorias do site...
@@ -19,10 +19,10 @@ Categorias encontradas no site: 37
    cultura/brazil-cultura             paginas=2   canais=8
    noticias                           paginas=2   canais=19
    noticias/brazil-noticias           paginas=2   canais=19
-   educacao                           paginas=2   canais=8
-   educacao/brazil-educacao           paginas=2   canais=8
-   entretenimento                     paginas=2   canais=16
-   entretenimento/brazil-entretenimento paginas=2   canais=16
+   educacao                           paginas=2   canais=7
+   educacao/brazil-educacao           paginas=2   canais=7
+   entretenimento                     paginas=2   canais=17
+   entretenimento/brazil-entretenimento paginas=2   canais=17
    geral                              paginas=2   canais=19
    geral/brazil-geral                 paginas=2   canais=19
    legislativo                        paginas=2   canais=11
@@ -101,12 +101,12 @@ Categorias encontradas no site: 37
      [OK]   STZ TV                                     https://cdn.live.br1.jmvstream.com/webtv/AVJ-12952/playlis
      [OK]   TaberTV                                    https://5fc584f3f19c9.streamlock.net/tabertv/videotabertv/
      [OK]   TCM 10 HD                                  https://live.tcm10.com.br/tcm10hd/stream.m3u8
-     [OK]   Telecolor                                  https://cloud.livescast.com:19360/telecolor/telecolor.m3u8
      [OK]   Telesur                                    https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/pl
      [OK]   Telesur English                            https://mblenmain01.telesur.ultrabase.net/mblivev3/hd/play
      [OK]   Televisora de Oriente                      https://cloud.fastchannel.es/manifiest/hls/prog9/tvo.m3u8
+     [OK]   TRT                                        https://vcp12.myplaytv.com/trt/trt/playlist.m3u8
      [OK]   TV Aldeia                                  https://stmv1.samcast.com.br/giovane7843/giovane7843/playl
-     [OK]   TV Arapuan                                 https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_
+     [OK]   TV Brasil Oeste                            https://5ad482a77183d.streamlock.net/operacaotbomt.com/ope
      [OK]   TV Brusque                                 https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.
      [OK]   TV Câmara                                  https://stream3.camara.gov.br/tv1/manifest.m3u8
      [OK]   TV CRET                                    https://radiocret.net:8082/hls/tvcret.m3u8
@@ -165,14 +165,14 @@ Categorias encontradas no site: 37
      [--]   SBT RS                                     youtube        <iframe src="https://www.youtu
      [--]   Somos TV                                   parado         http_404
      [--]   TAM TV                                     parado         erro_rede
+     [--]   Telecolor                                  parado         http_404
      [--]   Tigo Sports                                parado         erro_rede
      [--]   TNO Radio                                  parado         http_403
-     [--]   TRT                                        parado         http_404
      [--]   TV A Folha                                 parado         sem_segmentos
      [--]   TV ALERJ                                   parado         nao_e_m3u8
      [--]   TV Aparecida                               parado         nao_e_m3u8
+     [--]   TV Arapuan                                 parado         http_404
      [--]   TV Assembleia Minas Gerais                 parado         nao_e_m3u8
-     [--]   TV Brasil Oeste                            parado         http_403
      [--]   TVCa                                       parado         erro_rede
      [--]   TV Câmara Porto Alegre                     parado         nao_e_m3u8
      [--]   TV Canção Nova                             parado         nao_e_m3u8
@@ -188,11 +188,11 @@ Categorias encontradas no site: 37
      [--]   WOW TV                                     parado         nao_e_m3u8
 
 [5/5] Reconciliando com a lista anterior...
-     ~ AGUARDANDO TV Brasil Oeste  (falha 1/6)
-     ~ AGUARDANDO TRT  (falha 1/6)
-     ~ AGUARDANDO Somos TV  (falha 3/6)
-     ~ AGUARDANDO Anzoategui TV  (falha 3/6)
-     ~ AGUARDANDO Canal 10  (falha 4/6)
+     ~ AGUARDANDO TV Arapuan  (falha 1/6)
+     ~ AGUARDANDO Telecolor  (falha 1/6)
+     ~ AGUARDANDO Somos TV  (falha 4/6)
+     ~ AGUARDANDO Anzoategui TV  (falha 4/6)
+     ~ AGUARDANDO Canal 10  (falha 5/6)
 
 ==========================================================================
  LISTA GERADA: tvonlineaovivo.m3u
@@ -210,8 +210,7 @@ Categorias encontradas no site: 37
    Geral El Salvador      6
    Cultura Brasil         5
    Religioso El Salvador  5
-   Animação Brasil        2
-   Educação Brasil        2
+   Animação Brasil        3
    Geral                  2
    Legislativo            2
    Música                 2
@@ -220,10 +219,11 @@ Categorias encontradas no site: 37
    Séries Brasil          1
    Cultura                1
    Notícias               1
+   Educação Brasil        1
    Entretenimento Venezuela 1
    Geral Angola           1
    Estilo de Vida         1
    Religioso Venezuela    1
 
- Tempo total: 139.3s
+ Tempo total: 129.0s
 ==========================================================================
