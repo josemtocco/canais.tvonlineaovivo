@@ -1,12 +1,12 @@
 {
-  "atualizado": "2026-11-30 08:27:37",
+  "atualizado": "2026-12-01 02:08:39",
   "canais_no_site": 124,
-  "canais_tocando": 74,
-  "canais_sem_play": 43,
+  "canais_tocando": 78,
+  "canais_sem_play": 39,
   "youtube_embed_ignorados": 7,
   "na_lista_final": 79,
   "novos": 0,
-  "mantidos": 74,
+  "mantidos": 78,
   "removidos": 0,
   "por_categoria": {
     "Geral Venezuela": 13,
@@ -17,7 +17,8 @@
     "Geral El Salvador": 6,
     "Cultura Brasil": 5,
     "Religioso El Salvador": 5,
-    "Animação Brasil": 3,
+    "Animação Brasil": 2,
+    "Educação Brasil": 2,
     "Geral": 2,
     "Legislativo": 2,
     "Música": 2,
@@ -26,11 +27,10 @@
     "Séries Brasil": 1,
     "Cultura": 1,
     "Notícias": 1,
-    "Educação Brasil": 1,
     "Entretenimento Venezuela": 1,
     "Geral Angola": 1,
     "Estilo de Vida": 1,
     "Religioso Venezuela": 1
   },
-  "duracao_segundos": 129.0
+  "duracao_segundos": 156.4
 }
