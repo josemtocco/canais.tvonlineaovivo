@@ -1,12 +1,12 @@
 {
-  "atualizado": "2026-12-01 02:08:39",
+  "atualizado": "2026-12-02 02:36:03",
   "canais_no_site": 124,
-  "canais_tocando": 78,
-  "canais_sem_play": 39,
+  "canais_tocando": 76,
+  "canais_sem_play": 41,
   "youtube_embed_ignorados": 7,
   "na_lista_final": 79,
   "novos": 0,
-  "mantidos": 78,
+  "mantidos": 76,
   "removidos": 0,
   "por_categoria": {
     "Geral Venezuela": 13,
@@ -28,9 +28,9 @@
     "Cultura": 1,
     "Notícias": 1,
     "Entretenimento Venezuela": 1,
-    "Geral Angola": 1,
     "Estilo de Vida": 1,
-    "Religioso Venezuela": 1
+    "Religioso Venezuela": 1,
+    "Geral Angola": 1
   },
-  "duracao_segundos": 156.4
+  "duracao_segundos": 140.8
 }
