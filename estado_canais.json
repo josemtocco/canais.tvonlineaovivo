@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-02 02:36",
+  "atualizado": "2026-12-03 07:26",
   "limite_falhas": 6,
   "canais": {
     "geekdot": {
@@ -12,7 +12,7 @@
         "animacao/brazil"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "record": {
@@ -60,7 +60,7 @@
         "esportes/el-salvador-esportes"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "awtv": {
@@ -75,7 +75,7 @@
         "series/brazil-series"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "tvseries1aspanteras": {
@@ -88,7 +88,7 @@
         "series/brazil-series"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "stztv": {
@@ -103,7 +103,7 @@
         "noticias/brazil-noticias"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "unisultv": {
@@ -118,7 +118,7 @@
         "educacao/brazil-educacao"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "tvers": {
@@ -133,7 +133,7 @@
         "educacao/brazil-educacao"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "ebs": {
@@ -146,7 +146,7 @@
         "cultura/ethiopia"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "tvufop": {
@@ -161,7 +161,7 @@
         "educacao/brazil-educacao"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "tvlifeamerica": {
@@ -174,7 +174,7 @@
         "cultura/brazil-cultura"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "recordnews": {
@@ -187,7 +187,7 @@
         "noticias/brazil-noticias"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "tvideonews": {
@@ -200,7 +200,7 @@
         "noticias/brazil-noticias"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "tvzoom": {
@@ -215,7 +215,7 @@
         "entretenimento/brazil-entretenimento"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "un24": {
@@ -228,7 +228,7 @@
         "noticias/venezuela-noticias"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-26 21:35"
     },
     "tvbrusque": {
@@ -241,7 +241,7 @@
         "noticias/brazil-noticias"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "tcm10hd": {
@@ -254,7 +254,7 @@
         "noticias/brazil-noticias"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "tvsimsaomateus": {
@@ -266,7 +266,7 @@
         "noticias/brazil-noticias"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-26 21:35"
     },
     "istv": {
@@ -279,7 +279,7 @@
         "educacao/brazil-educacao"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "canaleducacao": {
@@ -292,7 +292,7 @@
         "educacao/brazil-educacao"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "sbt": {
@@ -307,7 +307,7 @@
         "geral/brazil-geral"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "redebrasil": {
@@ -321,7 +321,7 @@
         "geral"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "umatv": {
@@ -334,7 +334,7 @@
         "entretenimento/brazil-entretenimento"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "tvcuruca": {
@@ -347,7 +347,7 @@
         "entretenimento/brazil-entretenimento"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "loading": {
@@ -360,7 +360,7 @@
         "entretenimento/brazil-entretenimento"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "redengt": {
@@ -373,7 +373,7 @@
         "entretenimento/brazil-entretenimento"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "chromatv": {
@@ -386,7 +386,7 @@
         "entretenimento/brazil-entretenimento"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "elytv": {
@@ -399,34 +399,21 @@
         "entretenimento/brazil-entretenimento"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-16 06:34"
     },
-    "tvarapuan": {
-      "titulo": "TV Arapuan",
-      "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8",
+    "tvbrasiloeste": {
+      "titulo": "TV Brasil Oeste",
+      "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
       "logo": "",
-      "pagina": "https://canais.tvonlineaovivo.com.br/canal/tv-arapuan",
+      "pagina": "https://canais.tvonlineaovivo.com.br/canal/tv-brasil-oeste",
       "categorias": [
         "geral",
         "geral/brazil-geral"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
-      "primeira_vez": "2026-11-23 23:57"
-    },
-    "canal10": {
-      "titulo": "Canal 10",
-      "url": "https://5ca3e84a76d30.streamlock.net/tves/videotves/playlist.m3u8",
-      "logo": "",
-      "pagina": "https://canais.tvonlineaovivo.com.br/canal/canal-10",
-      "categorias": [
-        "geral",
-        "geral/el-salvador"
-      ],
-      "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
-      "primeira_vez": "2026-11-16 22:07"
+      "ultimo_ok": "2026-12-03 07:26",
+      "primeira_vez": "2026-11-14 03:54"
     },
     "tvmaismarica": {
       "titulo": "TV Mais Maricá",
@@ -438,20 +425,7 @@
         "geral/brazil-geral"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
-      "primeira_vez": "2026-11-14 03:54"
-    },
-    "unitv": {
-      "titulo": "UniTV",
-      "url": "https://vcp6.myplaytv.com/unitv/unitv/playlist.m3u8",
-      "logo": "",
-      "pagina": "https://canais.tvonlineaovivo.com.br/canal/unitv",
-      "categorias": [
-        "geral",
-        "geral/venezuela-geral"
-      ],
-      "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "tvnbn": {
@@ -464,7 +438,7 @@
         "geral/brazil-geral"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "tvaldeia": {
@@ -477,7 +451,7 @@
         "geral/brazil-geral"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "tvmetropole": {
@@ -489,7 +463,7 @@
         "geral/brazil-geral"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "tvmarajoara": {
@@ -501,7 +475,7 @@
         "geral/brazil-geral"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "tvcamara": {
@@ -513,7 +487,7 @@
         "legislativo"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "legislativeassemblyofelsalvador": {
@@ -526,7 +500,7 @@
         "legislativo/el-salvador-legislativo"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "btatv": {
@@ -539,7 +513,7 @@
         "musica/venezuela-musica"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "muzangalatv": {
@@ -552,7 +526,7 @@
         "musica/angola-musica"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "rittv": {
@@ -564,7 +538,7 @@
         "religioso"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "tvuniversal": {
@@ -576,7 +550,7 @@
         "religioso"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "redegospel": {
@@ -588,7 +562,7 @@
         "religioso"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "tvpadrecicero": {
@@ -600,7 +574,7 @@
         "religioso"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "tvterceiroanjo": {
@@ -612,7 +586,7 @@
         "religioso"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "kktv": {
@@ -625,7 +599,7 @@
         "religioso/angola-religioso"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "elcaminotv": {
@@ -638,7 +612,7 @@
         "religioso/el-salvador-religioso"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "gospelcartoon": {
@@ -650,7 +624,7 @@
         "religioso"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "impdtvworldwide": {
@@ -662,7 +636,7 @@
         "religioso"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "mastalk": {
@@ -674,7 +648,7 @@
         "entretenimento/venezuela"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "canal11tutv": {
@@ -686,7 +660,7 @@
         "geral/el-salvador"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "megavisioncanal19": {
@@ -698,7 +672,7 @@
         "geral/el-salvador"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "rtvcanal57": {
@@ -710,7 +684,7 @@
         "geral/el-salvador"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "canal3impresionante": {
@@ -722,7 +696,7 @@
         "geral/el-salvador"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "agapetv": {
@@ -734,7 +708,7 @@
         "geral/el-salvador"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "megavisioncanal21": {
@@ -746,7 +720,7 @@
         "geral/el-salvador"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "canal21tachira": {
@@ -758,7 +732,7 @@
         "geral/venezuela-geral"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "venevisioninternacional": {
@@ -770,20 +744,8 @@
         "geral/venezuela-geral"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
-    },
-    "somostv": {
-      "titulo": "Somos TV",
-      "url": "https://vcp3.myplaytv.com/somostv/somostv/playlist.m3u8",
-      "logo": "",
-      "pagina": "https://canais.tvonlineaovivo.com.br/canal/somos-tv",
-      "categorias": [
-        "geral/venezuela-geral"
-      ],
-      "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
-      "primeira_vez": "2026-11-17 20:59"
     },
     "latinatv": {
       "titulo": "Latina TV",
@@ -794,7 +756,7 @@
         "geral/venezuela-geral"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "valetv": {
@@ -806,7 +768,7 @@
         "geral/venezuela-geral"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "telecolor": {
@@ -818,7 +780,7 @@
         "geral/venezuela-geral"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "televisoradeoriente": {
@@ -830,8 +792,20 @@
         "geral/venezuela-geral"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
+    },
+    "anzoateguitv": {
+      "titulo": "Anzoategui TV",
+      "url": "https://vcp2.myplaytv.com/anzoateguitv/anzoateguitv/playlist.m3u8",
+      "logo": "",
+      "pagina": "https://canais.tvonlineaovivo.com.br/canal/anzoategui-tv",
+      "categorias": [
+        "geral/venezuela-geral"
+      ],
+      "falhas": 0,
+      "ultimo_ok": "2026-12-03 07:26",
+      "primeira_vez": "2026-11-17 20:59"
     },
     "catatumbotv": {
       "titulo": "Catatumbo TV",
@@ -842,7 +816,7 @@
         "geral/venezuela-geral"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "islatv": {
@@ -854,19 +828,7 @@
         "geral/venezuela-geral"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
-      "primeira_vez": "2026-11-14 03:54"
-    },
-    "trt": {
-      "titulo": "TRT",
-      "url": "https://vcp12.myplaytv.com/trt/trt/playlist.m3u8",
-      "logo": "",
-      "pagina": "https://canais.tvonlineaovivo.com.br/canal/trt",
-      "categorias": [
-        "geral/venezuela-geral"
-      ],
-      "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "siembratv": {
@@ -878,7 +840,7 @@
         "geral/venezuela-geral"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "promartv": {
@@ -890,7 +852,7 @@
         "geral/venezuela-geral"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "ploustv": {
@@ -903,7 +865,7 @@
         "estilo-de-vida/venezuela-estilo-de-vida"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "telesurenglish": {
@@ -915,7 +877,7 @@
         "noticias/venezuela-noticias"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "telesur": {
@@ -927,7 +889,7 @@
         "noticias/venezuela-noticias"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "tvleondejuda": {
@@ -939,7 +901,7 @@
         "religioso/el-salvador-religioso"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "tabertv": {
@@ -951,7 +913,7 @@
         "religioso/el-salvador-religioso"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "josuetv": {
@@ -963,7 +925,7 @@
         "religioso/el-salvador-religioso"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "tvcret": {
@@ -975,7 +937,7 @@
         "religioso/el-salvador-religioso"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "tvgetsemani": {
@@ -987,7 +949,7 @@
         "religioso/el-salvador-religioso"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
     "reformatv": {
@@ -999,34 +961,75 @@
         "religioso/venezuela-religioso"
       ],
       "falhas": 0,
-      "ultimo_ok": "2026-12-02 02:36",
+      "ultimo_ok": "2026-12-03 07:26",
       "primeira_vez": "2026-11-14 03:54"
     },
-    "tvbrasiloeste": {
-      "titulo": "TV Brasil Oeste",
-      "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
+    "tvarapuan": {
+      "titulo": "TV Arapuan",
+      "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8",
       "logo": "",
-      "pagina": "https://canais.tvonlineaovivo.com.br/canal/tv-brasil-oeste",
+      "pagina": "https://canais.tvonlineaovivo.com.br/canal/tv-arapuan",
       "categorias": [
         "geral",
         "geral/brazil-geral"
       ],
       "falhas": 1,
-      "ultimo_ok": "2026-12-01 02:08",
-      "primeira_vez": "2026-11-14 03:54",
-      "ultimo_status": "http_403"
+      "ultimo_ok": "2026-12-02 02:36",
+      "primeira_vez": "2026-11-23 23:57",
+      "ultimo_status": "http_404"
     },
-    "anzoateguitv": {
-      "titulo": "Anzoategui TV",
-      "url": "https://vcp2.myplaytv.com/anzoateguitv/anzoateguitv/playlist.m3u8",
+    "canal10": {
+      "titulo": "Canal 10",
+      "url": "https://5ca3e84a76d30.streamlock.net/tves/videotves/playlist.m3u8",
       "logo": "",
-      "pagina": "https://canais.tvonlineaovivo.com.br/canal/anzoategui-tv",
+      "pagina": "https://canais.tvonlineaovivo.com.br/canal/canal-10",
+      "categorias": [
+        "geral",
+        "geral/el-salvador"
+      ],
+      "falhas": 1,
+      "ultimo_ok": "2026-12-02 02:36",
+      "primeira_vez": "2026-11-16 22:07",
+      "ultimo_status": "http_404"
+    },
+    "unitv": {
+      "titulo": "UniTV",
+      "url": "https://vcp6.myplaytv.com/unitv/unitv/playlist.m3u8",
+      "logo": "",
+      "pagina": "https://canais.tvonlineaovivo.com.br/canal/unitv",
+      "categorias": [
+        "geral",
+        "geral/venezuela-geral"
+      ],
+      "falhas": 1,
+      "ultimo_ok": "2026-12-02 02:36",
+      "primeira_vez": "2026-11-14 03:54",
+      "ultimo_status": "http_404"
+    },
+    "somostv": {
+      "titulo": "Somos TV",
+      "url": "https://vcp3.myplaytv.com/somostv/somostv/playlist.m3u8",
+      "logo": "",
+      "pagina": "https://canais.tvonlineaovivo.com.br/canal/somos-tv",
       "categorias": [
         "geral/venezuela-geral"
       ],
       "falhas": 1,
-      "ultimo_ok": "2026-12-01 02:08",
+      "ultimo_ok": "2026-12-02 02:36",
       "primeira_vez": "2026-11-17 20:59",
+      "ultimo_status": "http_404"
+    },
+    "trt": {
+      "titulo": "TRT",
+      "url": "https://vcp12.myplaytv.com/trt/trt/playlist.m3u8",
+      "logo": "",
+      "pagina": "https://canais.tvonlineaovivo.com.br/canal/trt",
+      "categorias": [
+        "geral/venezuela-geral"
+      ],
+      "falhas": 1,
+      "ultimo_ok": "2026-12-02 02:36",
+      "primeira_vez": "2026-11-14 03:54",
       "ultimo_status": "http_404"
     },
     "tvzimbo": {
@@ -1037,7 +1040,7 @@
       "categorias": [
         "geral/angola"
       ],
-      "falhas": 1,
+      "falhas": 2,
       "ultimo_ok": "2026-12-01 02:08",
       "primeira_vez": "2026-11-14 03:54",
       "ultimo_status": "http_404"
