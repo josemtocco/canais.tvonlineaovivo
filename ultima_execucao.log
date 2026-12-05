@@ -1,6 +1,6 @@
 ==========================================================================
  TV ONLINE AO VIVO -> M3U para SS IPTV
- Inicio: 04/12/2026 20:52:11
+ Inicio: 05/12/2026 07:48:32
 ==========================================================================
 
 [1/5] Lendo as categorias do site...
@@ -64,7 +64,6 @@ Categorias encontradas no site: 37
      [OK]   Anzoategui TV                              https://vcp2.myplaytv.com/anzoateguitv/anzoateguitv/playli
      [OK]   AWTV                                       https://awtv.nuvemplay.live/hls/stream.m3u8
      [OK]   BTA TV                                     https://cloud.fastchannel.es/manifiest/hls/prog9/btatv.m3u
-     [OK]   Canal 10                                   https://5ca3e84a76d30.streamlock.net/tves/videotves/playli
      [OK]   Canal 11 TuTV                              https://stream.giostreaming.app/canal11/canal11.m3u8
      [OK]   Canal 21 Tachira                           https://stmv2.voxtvhd.com.br/canal21/canal21/playlist.m3u8
      [OK]   Canal 3 Impresionante                      https://cloud2.streaminglivehd.com:2020/hls/8036/8036.m3u8
@@ -99,6 +98,7 @@ Categorias encontradas no site: 37
      [OK]   RIT TV                                     https://acesso.ecast.site:3648/live/ritlive.m3u8
      [OK]   RTV Canal 57                               https://stream.giostreaming.app/rtvcanal57/rtvcanal57.m3u8
      [OK]   SBT                                        https://video05.logicahost.com.br/tvguajara/tvguajara/play
+     [OK]   Siembra TV                                 https://cloud2.streaminglivehd.com:1936/siembratv/siembrat
      [OK]   Somos TV                                   https://vcp3.myplaytv.com/somostv/somostv/playlist.m3u8
      [OK]   STZ TV                                     https://cdn.live.br1.jmvstream.com/webtv/AVJ-12952/playlis
      [OK]   TaberTV                                    https://5fc584f3f19c9.streamlock.net/tabertv/videotabertv/
@@ -143,6 +143,7 @@ Categorias encontradas no site: 37
      [--]   Band                                       embed          https://beyond.spalla.io/playe
      [--]   Bluey Brasil                               parado         nao_e_m3u8
      [--]   Boa Vontade TV                             parado         nao_e_m3u8
+     [--]   Canal 10                                   parado         http_404
      [--]   Canal 26 TV IAP                            parado         erro_rede
      [--]   Canal Gov                                  parado         nao_e_m3u8
      [--]   CWB TV                                     parado         http_404
@@ -163,7 +164,6 @@ Categorias encontradas no site: 37
      [--]   SBT RIBEIRÃO PRETO                         parado         nao_e_m3u8
      [--]   SBT Rio                                    youtube        <iframe     width="1280"     h
      [--]   SBT RS                                     youtube        <iframe src="https://www.youtu
-     [--]   Siembra TV                                 parado         http_404
      [--]   TAM TV                                     parado         erro_rede
      [--]   Tigo Sports                                parado         erro_rede
      [--]   TNO Radio                                  parado         http_403
@@ -188,9 +188,9 @@ Categorias encontradas no site: 37
      [--]   WOW TV                                     parado         nao_e_m3u8
 
 [5/5] Reconciliando com a lista anterior...
-     ~ AGUARDANDO UniTV  (falha 1/6)
-     ~ AGUARDANDO Siembra TV  (falha 1/6)
-     ~ AGUARDANDO TV Zimbo  (falha 4/6)
+     ~ AGUARDANDO Canal 10  (falha 1/6)
+     ~ AGUARDANDO UniTV  (falha 2/6)
+     ~ AGUARDANDO TV Zimbo  (falha 5/6)
 
 ==========================================================================
  LISTA GERADA: tvonlineaovivo.m3u
@@ -210,10 +210,10 @@ Categorias encontradas no site: 37
    Religioso El Salvador  5
    Animação Brasil        3
    Educação Brasil        2
-   Geral                  2
    Legislativo            2
    Música                 2
    Notícias Venezuela     2
+   Geral                  2
    Clássicos Brasil       1
    Séries Brasil          1
    Cultura                1
@@ -223,5 +223,5 @@ Categorias encontradas no site: 37
    Religioso Venezuela    1
    Geral Angola           1
 
- Tempo total: 147.3s
+ Tempo total: 141.1s
 ==========================================================================

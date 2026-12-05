@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-04 20:54:39",
+  "atualizado": "2026-12-05 07:50:54",
   "canais_no_site": 124,
   "canais_tocando": 76,
   "canais_sem_play": 41,
@@ -19,10 +19,10 @@
     "Religioso El Salvador": 5,
     "Animação Brasil": 3,
     "Educação Brasil": 2,
-    "Geral": 2,
     "Legislativo": 2,
     "Música": 2,
     "Notícias Venezuela": 2,
+    "Geral": 2,
     "Clássicos Brasil": 1,
     "Séries Brasil": 1,
     "Cultura": 1,
@@ -32,5 +32,5 @@
     "Religioso Venezuela": 1,
     "Geral Angola": 1
   },
-  "duracao_segundos": 147.3
+  "duracao_segundos": 141.1
 }
