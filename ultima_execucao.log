@@ -1,6 +1,6 @@
 ==========================================================================
  TV ONLINE AO VIVO -> M3U para SS IPTV
- Inicio: 06/12/2026 20:33:03
+ Inicio: 07/12/2026 08:15:42
 ==========================================================================
 
 [1/5] Lendo as categorias do site...
@@ -21,8 +21,8 @@ Categorias encontradas no site: 37
    noticias/brazil-noticias           paginas=2   canais=19
    educacao                           paginas=2   canais=8
    educacao/brazil-educacao           paginas=2   canais=8
-   entretenimento                     paginas=2   canais=16
-   entretenimento/brazil-entretenimento paginas=2   canais=16
+   entretenimento                     paginas=2   canais=17
+   entretenimento/brazil-entretenimento paginas=2   canais=17
    geral                              paginas=2   canais=18
    geral/brazil-geral                 paginas=2   canais=18
    legislativo                        paginas=2   canais=11
@@ -55,8 +55,8 @@ Categorias encontradas no site: 37
 
 [4/5] Testando se os links estao tocando...
 
-   TOCANDO ............ 71
-   NAO TOCANDO ........ 46  (contam falha)
+   TOCANDO ............ 74
+   NAO TOCANDO ........ 43  (contam falha)
    YOUTUBE/EMBED ...... 7  (nao tocam no SS IPTV, ignorados)
 
    --- canais OK ---
@@ -80,7 +80,6 @@ Categorias encontradas no site: 37
      [OK]   ISTV                                       https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.
      [OK]   Josue TV                                   https://videoserver.tmcreativos.com:19360/abbftuhxxs/abbft
      [OK]   KK TV                                      https://w1.manasat.com/ktv-angola/smil:ktv-angola.smil/pla
-     [OK]   Latina TV                                  https://streamtv.latinamedios.com:3413/live/latinatvlive.m
      [OK]   Legislative Assembly of El Salvador        https://streaming.asamblea.gob.sv/hls/plenariahd.m3u8
      [OK]   Loading                                    https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8
      [OK]   Mas Talk                                   https://vod2live.univtec.com/manifest/89290956-94ab-4950-a
@@ -102,15 +101,19 @@ Categorias encontradas no site: 37
      [OK]   STZ TV                                     https://cdn.live.br1.jmvstream.com/webtv/AVJ-12952/playlis
      [OK]   TaberTV                                    https://5fc584f3f19c9.streamlock.net/tabertv/videotabertv/
      [OK]   TCM 10 HD                                  https://live.tcm10.com.br/tcm10hd/stream.m3u8
+     [OK]   Telecolor                                  https://cloud.livescast.com:19360/telecolor/telecolor.m3u8
      [OK]   Telesur                                    https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/pl
      [OK]   Telesur English                            https://mblenmain01.telesur.ultrabase.net/mblivev3/hd/play
      [OK]   Televisora de Oriente                      https://cloud.fastchannel.es/manifiest/hls/prog9/tvo.m3u8
+     [OK]   TRT                                        https://vcp12.myplaytv.com/trt/trt/playlist.m3u8
      [OK]   TV Aldeia                                  https://stmv1.samcast.com.br/giovane7843/giovane7843/playl
+     [OK]   TV Brasil Oeste                            https://5ad482a77183d.streamlock.net/operacaotbomt.com/ope
      [OK]   TV Brusque                                 https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.
      [OK]   TV Câmara                                  https://stream3.camara.gov.br/tv1/manifest.m3u8
      [OK]   TV CRET                                    https://radiocret.net:8082/hls/tvcret.m3u8
      [OK]   TV Curuça                                  https://stmv1.srvif.com/tvcurucasp/tvcurucasp/playlist.m3u
      [OK]   TVE RS                                     https://streaming.procergs.com.br:8443/tve/stve/playlist.m
+     [OK]   TV Getsemani                               https://serversv.com:8080/hls/tvgetsemani.m3u8
      [OK]   TVídeoNews                                 https://video01.logicahost.com.br/tvideonews/tvideonews/pl
      [OK]   TV Leon de Juda                            https://6110f70ea8d0e.streamlock.net/1838/1838/playlist.m3
      [OK]   TV Life America                            https://streaming.cloudecast.com/hls/tvlifeamerica/index.m
@@ -145,6 +148,7 @@ Categorias encontradas no site: 37
      [--]   DiaTV                                      parado         nao_e_m3u8
      [--]   Diva Depressão                             parado         nao_e_m3u8
      [--]   KpopTV Play                                parado         erro_rede
+     [--]   Latina TV                                  parado         http_404
      [--]   NickOnline                                 parado         erro_rede
      [--]   Novo Tempo                                 parado         erro_rede
      [--]   Peppa Pig Brasil                           parado         nao_e_m3u8
@@ -161,22 +165,18 @@ Categorias encontradas no site: 37
      [--]   SBT RS                                     youtube        <iframe src="https://www.youtu
      [--]   Somos TV                                   parado         http_404
      [--]   TAM TV                                     parado         erro_rede
-     [--]   Telecolor                                  parado         http_404
      [--]   Tigo Sports                                parado         erro_rede
      [--]   TNO Radio                                  parado         http_403
-     [--]   TRT                                        parado         http_404
      [--]   TV A Folha                                 parado         sem_segmentos
      [--]   TV ALERJ                                   parado         nao_e_m3u8
      [--]   TV Aparecida                               parado         nao_e_m3u8
      [--]   TV Arapuan                                 parado         http_404
      [--]   TV Assembleia Minas Gerais                 parado         nao_e_m3u8
-     [--]   TV Brasil Oeste                            parado         http_403
      [--]   TVCa                                       parado         erro_rede
      [--]   TV Câmara Porto Alegre                     parado         nao_e_m3u8
      [--]   TV Canção Nova                             parado         nao_e_m3u8
      [--]   TV do Povo                                 parado         http_403
      [--]   TV Encontro das Aguas                      parado         http_403
-     [--]   TV Getsemani                               parado         http_404
      [--]   TV Justiça                                 parado         nao_e_m3u8
      [--]   TV Mundo Maior                             parado         nao_e_m3u8
      [--]   TV Nordestina                              parado         nao_e_m3u8
@@ -188,27 +188,24 @@ Categorias encontradas no site: 37
      [--]   WOW TV                                     parado         nao_e_m3u8
 
 [5/5] Reconciliando com a lista anterior...
-     ~ AGUARDANDO Telecolor  (falha 1/6)
-     ~ AGUARDANDO TV Getsemani  (falha 1/6)
-     ~ AGUARDANDO Somos TV  (falha 2/6)
-     ~ AGUARDANDO TV Arapuan  (falha 3/6)
-     ~ AGUARDANDO TV Brasil Oeste  (falha 3/6)
-     ~ AGUARDANDO TRT  (falha 3/6)
-     ~ AGUARDANDO Canal 10  (falha 4/6)
+     ~ AGUARDANDO Latina TV  (falha 1/6)
+     ~ AGUARDANDO Somos TV  (falha 3/6)
+     ~ AGUARDANDO TV Arapuan  (falha 4/6)
+     ~ AGUARDANDO Canal 10  (falha 5/6)
 
 ==========================================================================
  LISTA GERADA: tvonlineaovivo.m3u
  Canais na lista .......... 78
  Novos .................... 0
- Mantidos ................. 71
+ Mantidos ................. 74
  Removidos (6 falhas) ..... 0
 
  Canais por categoria:
    Geral Venezuela        13
    Religioso              9
-   Entretenimento Brasil  7
-   Geral Brasil           7
+   Entretenimento Brasil  8
    Notícias Brasil        6
+   Geral Brasil           6
    Geral El Salvador      6
    Cultura Brasil         5
    Religioso El Salvador  5
@@ -226,5 +223,5 @@ Categorias encontradas no site: 37
    Estilo de Vida         1
    Religioso Venezuela    1
 
- Tempo total: 137.8s
+ Tempo total: 141.3s
 ==========================================================================
