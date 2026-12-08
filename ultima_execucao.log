@@ -1,6 +1,6 @@
 ==========================================================================
  TV ONLINE AO VIVO -> M3U para SS IPTV
- Inicio: 07/12/2026 08:15:42
+ Inicio: 08/12/2026 02:01:34
 ==========================================================================
 
 [1/5] Lendo as categorias do site...
@@ -21,8 +21,8 @@ Categorias encontradas no site: 37
    noticias/brazil-noticias           paginas=2   canais=19
    educacao                           paginas=2   canais=8
    educacao/brazil-educacao           paginas=2   canais=8
-   entretenimento                     paginas=2   canais=17
-   entretenimento/brazil-entretenimento paginas=2   canais=17
+   entretenimento                     paginas=2   canais=16
+   entretenimento/brazil-entretenimento paginas=2   canais=16
    geral                              paginas=2   canais=18
    geral/brazil-geral                 paginas=2   canais=18
    legislativo                        paginas=2   canais=11
@@ -55,8 +55,8 @@ Categorias encontradas no site: 37
 
 [4/5] Testando se os links estao tocando...
 
-   TOCANDO ............ 74
-   NAO TOCANDO ........ 43  (contam falha)
+   TOCANDO ............ 77
+   NAO TOCANDO ........ 40  (contam falha)
    YOUTUBE/EMBED ...... 7  (nao tocam no SS IPTV, ignorados)
 
    --- canais OK ---
@@ -64,6 +64,7 @@ Categorias encontradas no site: 37
      [OK]   Anzoategui TV                              https://vcp2.myplaytv.com/anzoateguitv/anzoateguitv/playli
      [OK]   AWTV                                       https://awtv.nuvemplay.live/hls/stream.m3u8
      [OK]   BTA TV                                     https://cloud.fastchannel.es/manifiest/hls/prog9/btatv.m3u
+     [OK]   Canal 10                                   https://5ca3e84a76d30.streamlock.net/tves/videotves/playli
      [OK]   Canal 11 TuTV                              https://stream.giostreaming.app/canal11/canal11.m3u8
      [OK]   Canal 21 Tachira                           https://stmv2.voxtvhd.com.br/canal21/canal21/playlist.m3u8
      [OK]   Canal 3 Impresionante                      https://cloud2.streaminglivehd.com:2020/hls/8036/8036.m3u8
@@ -80,6 +81,7 @@ Categorias encontradas no site: 37
      [OK]   ISTV                                       https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.
      [OK]   Josue TV                                   https://videoserver.tmcreativos.com:19360/abbftuhxxs/abbft
      [OK]   KK TV                                      https://w1.manasat.com/ktv-angola/smil:ktv-angola.smil/pla
+     [OK]   Latina TV                                  https://streamtv.latinamedios.com:3413/live/latinatvlive.m
      [OK]   Legislative Assembly of El Salvador        https://streaming.asamblea.gob.sv/hls/plenariahd.m3u8
      [OK]   Loading                                    https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8
      [OK]   Mas Talk                                   https://vod2live.univtec.com/manifest/89290956-94ab-4950-a
@@ -98,6 +100,7 @@ Categorias encontradas no site: 37
      [OK]   RTV Canal 57                               https://stream.giostreaming.app/rtvcanal57/rtvcanal57.m3u8
      [OK]   SBT                                        https://video05.logicahost.com.br/tvguajara/tvguajara/play
      [OK]   Siembra TV                                 https://cloud2.streaminglivehd.com:1936/siembratv/siembrat
+     [OK]   Somos TV                                   https://vcp3.myplaytv.com/somostv/somostv/playlist.m3u8
      [OK]   STZ TV                                     https://cdn.live.br1.jmvstream.com/webtv/AVJ-12952/playlis
      [OK]   TaberTV                                    https://5fc584f3f19c9.streamlock.net/tabertv/videotabertv/
      [OK]   TCM 10 HD                                  https://live.tcm10.com.br/tcm10hd/stream.m3u8
@@ -107,9 +110,8 @@ Categorias encontradas no site: 37
      [OK]   Televisora de Oriente                      https://cloud.fastchannel.es/manifiest/hls/prog9/tvo.m3u8
      [OK]   TRT                                        https://vcp12.myplaytv.com/trt/trt/playlist.m3u8
      [OK]   TV Aldeia                                  https://stmv1.samcast.com.br/giovane7843/giovane7843/playl
-     [OK]   TV Brasil Oeste                            https://5ad482a77183d.streamlock.net/operacaotbomt.com/ope
+     [OK]   TV Arapuan                                 https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_
      [OK]   TV Brusque                                 https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.
-     [OK]   TV Câmara                                  https://stream3.camara.gov.br/tv1/manifest.m3u8
      [OK]   TV CRET                                    https://radiocret.net:8082/hls/tvcret.m3u8
      [OK]   TV Curuça                                  https://stmv1.srvif.com/tvcurucasp/tvcurucasp/playlist.m3u
      [OK]   TVE RS                                     https://streaming.procergs.com.br:8443/tve/stve/playlist.m
@@ -127,6 +129,7 @@ Categorias encontradas no site: 37
      [OK]   TV Terceiro Anjo                           https://streamer1.streamhost.org/salive/GMI3anjoh/playlist
      [OK]   TV UFOP                                    https://app.tvufop.com.br/hls/tvufop.m3u8
      [OK]   TV Universal                               https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.s
+     [OK]   TV Zimbo                                   https://sgn-cdn-video.vods2africa.com/Tv-Zimbo/index.fmp4.
      [OK]   TV Zoom                                    https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/pl
      [OK]   UMA TV                                     https://umatv.nuvemplay.live/hls/stream.m3u8
      [OK]   UN24                                       https://59d39900ebfb8.streamlock.net/untv-720/untv-720/pla
@@ -141,14 +144,12 @@ Categorias encontradas no site: 37
      [--]   Band                                       embed          https://beyond.spalla.io/playe
      [--]   Bluey Brasil                               parado         nao_e_m3u8
      [--]   Boa Vontade TV                             parado         nao_e_m3u8
-     [--]   Canal 10                                   parado         http_404
      [--]   Canal 26 TV IAP                            parado         erro_rede
      [--]   Canal Gov                                  parado         nao_e_m3u8
      [--]   CWB TV                                     parado         http_404
      [--]   DiaTV                                      parado         nao_e_m3u8
      [--]   Diva Depressão                             parado         nao_e_m3u8
      [--]   KpopTV Play                                parado         erro_rede
-     [--]   Latina TV                                  parado         http_404
      [--]   NickOnline                                 parado         erro_rede
      [--]   Novo Tempo                                 parado         erro_rede
      [--]   Peppa Pig Brasil                           parado         nao_e_m3u8
@@ -163,16 +164,16 @@ Categorias encontradas no site: 37
      [--]   SBT RIBEIRÃO PRETO                         parado         nao_e_m3u8
      [--]   SBT Rio                                    youtube        <iframe     width="1280"     h
      [--]   SBT RS                                     youtube        <iframe src="https://www.youtu
-     [--]   Somos TV                                   parado         http_404
      [--]   TAM TV                                     parado         erro_rede
      [--]   Tigo Sports                                parado         erro_rede
      [--]   TNO Radio                                  parado         http_403
      [--]   TV A Folha                                 parado         sem_segmentos
      [--]   TV ALERJ                                   parado         nao_e_m3u8
      [--]   TV Aparecida                               parado         nao_e_m3u8
-     [--]   TV Arapuan                                 parado         http_404
      [--]   TV Assembleia Minas Gerais                 parado         nao_e_m3u8
+     [--]   TV Brasil Oeste                            parado         http_403
      [--]   TVCa                                       parado         erro_rede
+     [--]   TV Câmara                                  parado         erro_rede
      [--]   TV Câmara Porto Alegre                     parado         nao_e_m3u8
      [--]   TV Canção Nova                             parado         nao_e_m3u8
      [--]   TV do Povo                                 parado         http_403
@@ -184,28 +185,26 @@ Categorias encontradas no site: 37
      [--]   TV Paraense                                parado         http_404
      [--]   TV Sul de Minas                            parado         http_404
      [--]   TV Thathi SBT                              parado         nao_e_m3u8
-     [--]   TV Zimbo                                   parado         http_404
      [--]   WOW TV                                     parado         nao_e_m3u8
 
 [5/5] Reconciliando com a lista anterior...
-     ~ AGUARDANDO Latina TV  (falha 1/6)
-     ~ AGUARDANDO Somos TV  (falha 3/6)
-     ~ AGUARDANDO TV Arapuan  (falha 4/6)
-     ~ AGUARDANDO Canal 10  (falha 5/6)
+     + NOVO .... TV Zimbo
+     ~ AGUARDANDO TV Brasil Oeste  (falha 1/6)
+     ~ AGUARDANDO TV Câmara  (falha 1/6)
 
 ==========================================================================
  LISTA GERADA: tvonlineaovivo.m3u
- Canais na lista .......... 78
- Novos .................... 0
- Mantidos ................. 74
+ Canais na lista .......... 79
+ Novos .................... 1
+ Mantidos ................. 76
  Removidos (6 falhas) ..... 0
 
  Canais por categoria:
    Geral Venezuela        13
    Religioso              9
-   Entretenimento Brasil  8
+   Entretenimento Brasil  7
+   Geral Brasil           7
    Notícias Brasil        6
-   Geral Brasil           6
    Geral El Salvador      6
    Cultura Brasil         5
    Religioso El Salvador  5
@@ -220,8 +219,9 @@ Categorias encontradas no site: 37
    Cultura                1
    Notícias               1
    Entretenimento         1
+   Geral Angola           1
    Estilo de Vida         1
    Religioso Venezuela    1
 
- Tempo total: 141.3s
+ Tempo total: 167.8s
 ==========================================================================
