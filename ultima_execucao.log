@@ -1,6 +1,6 @@
 ==========================================================================
  TV ONLINE AO VIVO -> M3U para SS IPTV
- Inicio: 14/12/2026 14:08:46
+ Inicio: 15/12/2026 13:57:50
 ==========================================================================
 
 [1/5] Lendo as categorias do site...
@@ -55,8 +55,8 @@ Categorias encontradas no site: 37
 
 [4/5] Testando se os links estao tocando...
 
-   TOCANDO ............ 77
-   NAO TOCANDO ........ 40  (contam falha)
+   TOCANDO ............ 75
+   NAO TOCANDO ........ 42  (contam falha)
    YOUTUBE/EMBED ...... 7  (nao tocam no SS IPTV, ignorados)
 
    --- canais OK ---
@@ -89,11 +89,11 @@ Categorias encontradas no site: 37
      [OK]   Megavision Canal 21                        https://mgvchannel21-ioriver-cdn.encoders.immergo.tv/maste
      [OK]   Muzangala TV                               https://5cf4a2c2512a2.streamlock.net/tvmuzangala/tvmuzanga
      [OK]   Plous TV                                   https://vcp.myplaytv.com/glowtv/glowtv/playlist.m3u8
+     [OK]   PromarTV                                   https://vcp.myplaytv.com/promar/promar/playlist.m3u8
      [OK]   Record                                     https://cdn.live.br1.jmvstream.com/w/LVW-10842/LVW10842_51
      [OK]   Record News                                https://stream.ads.ottera.tv/playlist.m3u8?network_id=5431
      [OK]   Rede Brasil                                https://redebrasil.nuvemplay.live/hls/stream.m3u8
      [OK]   Rede Gospel                                https://redegospel-aovivo.nuvemplay.live/hls/stream.m3u8
-     [OK]   Rede NGT                                   https://isaocorp.cloudecast.com/ngt/index.m3u8
      [OK]   Reforma TV                                 https://5bf8041cb3fed.streamlock.net/ReformaTV/ReformaTV/p
      [OK]   RIT TV                                     https://acesso.ecast.site:3648/live/ritlive.m3u8
      [OK]   RTV Canal 57                               https://stream.giostreaming.app/rtvcanal57/rtvcanal57.m3u8
@@ -109,8 +109,6 @@ Categorias encontradas no site: 37
      [OK]   Televisora de Oriente                      https://cloud.fastchannel.es/manifiest/hls/prog9/tvo.m3u8
      [OK]   TRT                                        https://vcp12.myplaytv.com/trt/trt/playlist.m3u8
      [OK]   TV Aldeia                                  https://stmv1.samcast.com.br/giovane7843/giovane7843/playl
-     [OK]   TV Arapuan                                 https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_
-     [OK]   TV Brasil Oeste                            https://5ad482a77183d.streamlock.net/operacaotbomt.com/ope
      [OK]   TV Brusque                                 https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.
      [OK]   TV Câmara                                  https://stream3.camara.gov.br/tv1/manifest.m3u8
      [OK]   TV CRET                                    https://radiocret.net:8082/hls/tvcret.m3u8
@@ -154,9 +152,9 @@ Categorias encontradas no site: 37
      [--]   Novo Tempo                                 parado         erro_rede
      [--]   Peppa Pig Brasil                           parado         nao_e_m3u8
      [--]   PJ Masks Brasil                            parado         nao_e_m3u8
-     [--]   PromarTV                                   parado         http_404
      [--]   RBATV                                      embed          https://player.jmvstream.com/l
      [--]   Rede Massa                                 youtube        <iframe src="https://www.youtu
+     [--]   Rede NGT                                   parado         http_404
      [--]   Rede Novo Tempo de Comunicação             parado         nao_e_m3u8
      [--]   RedeTV!                                    embed          https://geo.dailymotion.com/pl
      [--]   Rio TV Câmara                              parado         nao_e_m3u8
@@ -171,7 +169,9 @@ Categorias encontradas no site: 37
      [--]   TV A Folha                                 parado         sem_segmentos
      [--]   TV ALERJ                                   parado         nao_e_m3u8
      [--]   TV Aparecida                               parado         nao_e_m3u8
+     [--]   TV Arapuan                                 parado         http_404
      [--]   TV Assembleia Minas Gerais                 parado         nao_e_m3u8
+     [--]   TV Brasil Oeste                            parado         http_403
      [--]   TVCa                                       parado         erro_rede
      [--]   TV Câmara Porto Alegre                     parado         nao_e_m3u8
      [--]   TV Canção Nova                             parado         nao_e_m3u8
@@ -188,14 +188,16 @@ Categorias encontradas no site: 37
      [--]   WOW TV                                     parado         nao_e_m3u8
 
 [5/5] Reconciliando com a lista anterior...
-     ~ AGUARDANDO PromarTV  (falha 1/6)
-     ~ AGUARDANDO TV Sim São Mateus  (falha 4/6)
+     ~ AGUARDANDO Rede NGT  (falha 1/6)
+     ~ AGUARDANDO TV Arapuan  (falha 1/6)
+     ~ AGUARDANDO TV Brasil Oeste  (falha 1/6)
+     ~ AGUARDANDO TV Sim São Mateus  (falha 5/6)
 
 ==========================================================================
  LISTA GERADA: tvonlineaovivo.m3u
  Canais na lista .......... 79
  Novos .................... 0
- Mantidos ................. 77
+ Mantidos ................. 75
  Removidos (6 falhas) ..... 0
 
  Canais por categoria:
@@ -222,5 +224,5 @@ Categorias encontradas no site: 37
    Estilo de Vida         1
    Religioso Venezuela    1
 
- Tempo total: 140.5s
+ Tempo total: 136.7s
 ==========================================================================
