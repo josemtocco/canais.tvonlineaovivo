@@ -1,6 +1,6 @@
 ==========================================================================
  TV ONLINE AO VIVO -> M3U para SS IPTV
- Inicio: 17/12/2026 13:07:25
+ Inicio: 17/12/2026 22:06:49
 ==========================================================================
 
 [1/5] Lendo as categorias do site...
@@ -55,12 +55,13 @@ Categorias encontradas no site: 37
 
 [4/5] Testando se os links estao tocando...
 
-   TOCANDO ............ 74
-   NAO TOCANDO ........ 42  (contam falha)
+   TOCANDO ............ 76
+   NAO TOCANDO ........ 40  (contam falha)
    YOUTUBE/EMBED ...... 7  (nao tocam no SS IPTV, ignorados)
 
    --- canais OK ---
      [OK]   Agape TV                                   https://5fc584f3f19c9.streamlock.net/agape/smil:agape.smil
+     [OK]   Anzoategui TV                              https://vcp2.myplaytv.com/anzoateguitv/anzoateguitv/playli
      [OK]   AWTV                                       https://awtv.nuvemplay.live/hls/stream.m3u8
      [OK]   BTA TV                                     https://cloud.fastchannel.es/manifiest/hls/prog9/btatv.m3u
      [OK]   Canal 10                                   https://5ca3e84a76d30.streamlock.net/tves/videotves/playli
@@ -109,7 +110,6 @@ Categorias encontradas no site: 37
      [OK]   TRT                                        https://vcp12.myplaytv.com/trt/trt/playlist.m3u8
      [OK]   TV Aldeia                                  https://stmv1.samcast.com.br/giovane7843/giovane7843/playl
      [OK]   TV Arapuan                                 https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_
-     [OK]   TV Brasil Oeste                            https://5ad482a77183d.streamlock.net/operacaotbomt.com/ope
      [OK]   TV Brusque                                 https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.
      [OK]   TV Câmara                                  https://stream3.camara.gov.br/tv1/manifest.m3u8
      [OK]   TV CRET                                    https://radiocret.net:8082/hls/tvcret.m3u8
@@ -126,17 +126,18 @@ Categorias encontradas no site: 37
      [OK]   TV Padre Cicero                            https://video01.logicahost.com.br/tvpadrecicero/tvpadrecic
      [OK]   TV Series 1 As Panteras                    https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
      [OK]   TV Terceiro Anjo                           https://streamer1.streamhost.org/salive/GMI3anjoh/playlist
+     [OK]   TV UFOP                                    https://app.tvufop.com.br/hls/tvufop.m3u8
      [OK]   TV Universal                               https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.s
      [OK]   TV Zimbo                                   https://sgn-cdn-video.vods2africa.com/Tv-Zimbo/index.fmp4.
      [OK]   TV Zoom                                    https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/pl
      [OK]   UMA TV                                     https://umatv.nuvemplay.live/hls/stream.m3u8
      [OK]   UN24                                       https://59d39900ebfb8.streamlock.net/untv-720/untv-720/pla
      [OK]   UNISUL TV                                  https://sitetv.brasilstream.com.br/hls/sitetv/index.m3u8?t
+     [OK]   UniTV                                      https://vcp6.myplaytv.com/unitv/unitv/playlist.m3u8
      [OK]   Vale TV                                    https://59d39900ebfb8.streamlock.net/valetv_480/valetv_480
      [OK]   Venevision Internacional                   https://vod2live.univtec.com/manifest/4c41c0d8-e2e4-43cc-b
 
    --- canais com problema ---
-     [--]   Anzoategui TV                              parado         http_404
      [--]   Arbol de Vida TV                           parado         erro_rede
      [--]   Assembleia SC: AO VIVO                     parado         nao_e_m3u8
      [--]   Band                                       embed          https://beyond.spalla.io/playe
@@ -169,6 +170,7 @@ Categorias encontradas no site: 37
      [--]   TV ALERJ                                   parado         nao_e_m3u8
      [--]   TV Aparecida                               parado         nao_e_m3u8
      [--]   TV Assembleia Minas Gerais                 parado         nao_e_m3u8
+     [--]   TV Brasil Oeste                            parado         http_403
      [--]   TVCa                                       parado         erro_rede
      [--]   TV Câmara Porto Alegre                     parado         nao_e_m3u8
      [--]   TV Canção Nova                             parado         nao_e_m3u8
@@ -182,21 +184,17 @@ Categorias encontradas no site: 37
      [--]   TV Sim São Mateus                          parado         http_404
      [--]   TV Sul de Minas                            parado         http_404
      [--]   TV Thathi SBT                              parado         nao_e_m3u8
-     [--]   TV UFOP                                    parado         erro_rede
-     [--]   UniTV                                      parado         erro_rede
      [--]   WOW TV                                     parado         nao_e_m3u8
 
 [5/5] Reconciliando com a lista anterior...
-     ~ AGUARDANDO TV UFOP  (falha 1/6)
-     ~ AGUARDANDO UniTV  (falha 1/6)
-     ? SUMIU DO SITE IMPD TV Worldwide  (falha 1/6)
-     ~ AGUARDANDO Anzoategui TV  (falha 4/6)
+     ~ AGUARDANDO TV Brasil Oeste  (falha 1/6)
+     ? SUMIU DO SITE IMPD TV Worldwide  (falha 2/6)
 
 ==========================================================================
  LISTA GERADA: tvonlineaovivo.m3u
  Canais na lista .......... 78
  Novos .................... 0
- Mantidos ................. 74
+ Mantidos ................. 76
  Removidos (6 falhas) ..... 0
 
  Canais por categoria:
@@ -223,5 +221,5 @@ Categorias encontradas no site: 37
    Estilo de Vida         1
    Religioso Venezuela    1
 
- Tempo total: 137.7s
+ Tempo total: 146.5s
 ==========================================================================
