@@ -1,6 +1,6 @@
 ==========================================================================
  TV ONLINE AO VIVO -> M3U para SS IPTV
- Inicio: 19/12/2026 05:14:41
+ Inicio: 19/12/2026 12:10:46
 ==========================================================================
 
 [1/5] Lendo as categorias do site...
@@ -55,8 +55,8 @@ Categorias encontradas no site: 37
 
 [4/5] Testando se os links estao tocando...
 
-   TOCANDO ............ 75
-   NAO TOCANDO ........ 41  (contam falha)
+   TOCANDO ............ 74
+   NAO TOCANDO ........ 42  (contam falha)
    YOUTUBE/EMBED ...... 7  (nao tocam no SS IPTV, ignorados)
 
    --- canais OK ---
@@ -113,7 +113,6 @@ Categorias encontradas no site: 37
      [OK]   TV Câmara                                  https://stream3.camara.gov.br/tv1/manifest.m3u8
      [OK]   TV CRET                                    https://radiocret.net:8082/hls/tvcret.m3u8
      [OK]   TV Curuça                                  https://stmv1.srvif.com/tvcurucasp/tvcurucasp/playlist.m3u
-     [OK]   TVE RS                                     https://streaming.procergs.com.br:8443/tve/stve/playlist.m
      [OK]   TV Getsemani                               https://serversv.com:8080/hls/tvgetsemani.m3u8
      [OK]   TVídeoNews                                 https://video01.logicahost.com.br/tvideonews/tvideonews/pl
      [OK]   TV Leon de Juda                            https://6110f70ea8d0e.streamlock.net/1838/1838/playlist.m3
@@ -176,6 +175,7 @@ Categorias encontradas no site: 37
      [--]   TV Canção Nova                             parado         nao_e_m3u8
      [--]   TV do Povo                                 parado         http_403
      [--]   TV Encontro das Aguas                      parado         http_403
+     [--]   TVE RS                                     parado         erro_rede
      [--]   TV Justiça                                 parado         nao_e_m3u8
      [--]   TV Mundo Maior                             parado         nao_e_m3u8
      [--]   TV Nordestina                              parado         nao_e_m3u8
@@ -187,16 +187,16 @@ Categorias encontradas no site: 37
      [--]   WOW TV                                     parado         nao_e_m3u8
 
 [5/5] Reconciliando com a lista anterior...
-     ~ AGUARDANDO TV Arapuan  (falha 1/6)
-     ~ AGUARDANDO Canal 10  (falha 1/6)
-     - REMOVIDO  IMPD TV Worldwide  (6 falhas seguidas)
+     ~ AGUARDANDO TVE RS  (falha 1/6)
+     ~ AGUARDANDO TV Arapuan  (falha 2/6)
+     ~ AGUARDANDO Canal 10  (falha 2/6)
 
 ==========================================================================
  LISTA GERADA: tvonlineaovivo.m3u
  Canais na lista .......... 77
  Novos .................... 0
- Mantidos ................. 75
- Removidos (6 falhas) ..... 1
+ Mantidos ................. 74
+ Removidos (6 falhas) ..... 0
 
  Canais por categoria:
    Geral Venezuela        13
@@ -222,5 +222,5 @@ Categorias encontradas no site: 37
    Estilo de Vida         1
    Religioso Venezuela    1
 
- Tempo total: 129.6s
+ Tempo total: 127.5s
 ==========================================================================
