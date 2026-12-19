@@ -1,5 +1,5 @@
 #EXTM3U
-#PLAYLIST:TV Online Ao Vivo — atualizado em 18/12/2026 22:03
+#PLAYLIST:TV Online Ao Vivo — atualizado em 19/12/2026 05:16
 #EXTINF:-1 tvg-id="Canal10" tvg-name="Canal 10" tvg-logo="" group-title="Geral" content-type="video",Canal 10
 https://5ca3e84a76d30.streamlock.net/tves/videotves/playlist.m3u8
 #EXTINF:-1 tvg-id="Unitv" tvg-name="UniTV" tvg-logo="" group-title="Geral" content-type="video",UniTV
@@ -106,8 +106,6 @@ https://5cf4a2c2512a2.streamlock.net/tvmuzangala/tvmuzangala/playlist.m3u8
 https://5d32e2b9b7eed.streamlock.net:4443/ectv/ectv/playlist.m3u8
 #EXTINF:-1 tvg-id="Gospelcartoon" tvg-name="Gospel Cartoon" tvg-logo="" group-title="Religioso" content-type="video",Gospel Cartoon
 https://stmv1.srvif.com/gospelcartoon/gospelcartoon/playlist.m3u8
-#EXTINF:-1 tvg-id="Impdtvworldwide" tvg-name="IMPD TV Worldwide" tvg-logo="" group-title="Religioso" content-type="video",IMPD TV Worldwide
-https://igrejamundial.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="Kktv" tvg-name="KK TV" tvg-logo="" group-title="Religioso" content-type="video",KK TV
 https://w1.manasat.com/ktv-angola/smil:ktv-angola.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Redegospel" tvg-name="Rede Gospel" tvg-logo="" group-title="Religioso" content-type="video",Rede Gospel
