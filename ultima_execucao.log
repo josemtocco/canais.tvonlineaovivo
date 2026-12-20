@@ -1,6 +1,6 @@
 ==========================================================================
  TV ONLINE AO VIVO -> M3U para SS IPTV
- Inicio: 20/12/2026 05:02:56
+ Inicio: 20/12/2026 12:19:00
 ==========================================================================
 
 [1/5] Lendo as categorias do site...
@@ -79,7 +79,6 @@ Categorias encontradas no site: 37
      [OK]   ISTV                                       https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.
      [OK]   Josue TV                                   https://videoserver.tmcreativos.com:19360/abbftuhxxs/abbft
      [OK]   KK TV                                      https://w1.manasat.com/ktv-angola/smil:ktv-angola.smil/pla
-     [OK]   Latina TV                                  https://streamtv.latinamedios.com:3413/live/latinatvlive.m
      [OK]   Legislative Assembly of El Salvador        https://streaming.asamblea.gob.sv/hls/plenariahd.m3u8
      [OK]   Loading                                    https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8
      [OK]   Mas Talk                                   https://vod2live.univtec.com/manifest/89290956-94ab-4950-a
@@ -106,6 +105,7 @@ Categorias encontradas no site: 37
      [OK]   Televisora de Oriente                      https://cloud.fastchannel.es/manifiest/hls/prog9/tvo.m3u8
      [OK]   TRT                                        https://vcp12.myplaytv.com/trt/trt/playlist.m3u8
      [OK]   TV Aldeia                                  https://stmv1.samcast.com.br/giovane7843/giovane7843/playl
+     [OK]   TV Brasil Oeste                            https://5ad482a77183d.streamlock.net/operacaotbomt.com/ope
      [OK]   TV Brusque                                 https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.
      [OK]   TV Câmara                                  https://stream3.camara.gov.br/tv1/manifest.m3u8
      [OK]   TV CRET                                    https://radiocret.net:8082/hls/tvcret.m3u8
@@ -146,6 +146,7 @@ Categorias encontradas no site: 37
      [--]   DiaTV                                      parado         nao_e_m3u8
      [--]   Diva Depressão                             parado         nao_e_m3u8
      [--]   KpopTV Play                                parado         erro_rede
+     [--]   Latina TV                                  parado         http_404
      [--]   NickOnline                                 parado         erro_rede
      [--]   Novo Tempo                                 parado         erro_rede
      [--]   Peppa Pig Brasil                           parado         nao_e_m3u8
@@ -165,12 +166,11 @@ Categorias encontradas no site: 37
      [--]   TAM TV                                     parado         erro_rede
      [--]   Tigo Sports                                parado         erro_rede
      [--]   TNO Radio                                  parado         http_403
-     [--]   TV A Folha                                 parado         http_404
+     [--]   TV A Folha                                 parado         sem_segmentos
      [--]   TV ALERJ                                   parado         nao_e_m3u8
      [--]   TV Aparecida                               parado         nao_e_m3u8
      [--]   TV Arapuan                                 parado         http_404
      [--]   TV Assembleia Minas Gerais                 parado         nao_e_m3u8
-     [--]   TV Brasil Oeste                            parado         http_403
      [--]   TVCa                                       parado         erro_rede
      [--]   TV Câmara Porto Alegre                     parado         nao_e_m3u8
      [--]   TV Canção Nova                             parado         nao_e_m3u8
@@ -187,18 +187,18 @@ Categorias encontradas no site: 37
      [--]   WOW TV                                     parado         nao_e_m3u8
 
 [5/5] Reconciliando com a lista anterior...
-     ~ AGUARDANDO Siembra TV  (falha 1/6)
-     ~ AGUARDANDO TaberTV  (falha 1/6)
-     ~ AGUARDANDO TV Arapuan  (falha 2/6)
-     ~ AGUARDANDO TV Brasil Oeste  (falha 2/6)
-     ~ AGUARDANDO Canal 10  (falha 5/6)
+     ~ AGUARDANDO Latina TV  (falha 1/6)
+     ~ AGUARDANDO Siembra TV  (falha 2/6)
+     ~ AGUARDANDO TaberTV  (falha 2/6)
+     ~ AGUARDANDO TV Arapuan  (falha 3/6)
+     - REMOVIDO  Canal 10  (6 falhas seguidas)
 
 ==========================================================================
  LISTA GERADA: tvonlineaovivo.m3u
- Canais na lista .......... 77
+ Canais na lista .......... 76
  Novos .................... 0
  Mantidos ................. 72
- Removidos (6 falhas) ..... 0
+ Removidos (6 falhas) ..... 1
 
  Canais por categoria:
    Geral Venezuela        13
@@ -211,7 +211,6 @@ Categorias encontradas no site: 37
    Religioso El Salvador  5
    Animação Brasil        3
    Educação Brasil        2
-   Geral                  2
    Legislativo            2
    Música                 2
    Notícias Venezuela     2
@@ -219,10 +218,11 @@ Categorias encontradas no site: 37
    Séries Brasil          1
    Cultura                1
    Notícias               1
+   Geral                  1
    Entretenimento Venezuela 1
    Geral Angola           1
    Estilo de Vida         1
    Religioso Venezuela    1
 
- Tempo total: 136.2s
+ Tempo total: 134.4s
 ==========================================================================
