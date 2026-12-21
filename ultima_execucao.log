@@ -1,6 +1,6 @@
 ==========================================================================
  TV ONLINE AO VIVO -> M3U para SS IPTV
- Inicio: 20/12/2026 21:37:45
+ Inicio: 21/12/2026 05:42:15
 ==========================================================================
 
 [1/5] Lendo as categorias do site...
@@ -55,8 +55,8 @@ Categorias encontradas no site: 37
 
 [4/5] Testando se os links estao tocando...
 
-   TOCANDO ............ 70
-   NAO TOCANDO ........ 46  (contam falha)
+   TOCANDO ............ 72
+   NAO TOCANDO ........ 44  (contam falha)
    YOUTUBE/EMBED ...... 7  (nao tocam no SS IPTV, ignorados)
 
    --- canais OK ---
@@ -90,6 +90,7 @@ Categorias encontradas no site: 37
      [OK]   PromarTV                                   https://vcp.myplaytv.com/promar/promar/playlist.m3u8
      [OK]   Record                                     https://cdn.live.br1.jmvstream.com/w/LVW-10842/LVW10842_51
      [OK]   Record News                                https://stream.ads.ottera.tv/playlist.m3u8?network_id=5431
+     [OK]   Rede Brasil                                https://redebrasil.nuvemplay.live/hls/stream.m3u8
      [OK]   Rede Gospel                                https://redegospel-aovivo.nuvemplay.live/hls/stream.m3u8
      [OK]   Rede NGT                                   https://isaocorp.cloudecast.com/ngt/index.m3u8
      [OK]   Reforma TV                                 https://5bf8041cb3fed.streamlock.net/ReformaTV/ReformaTV/p
@@ -100,6 +101,7 @@ Categorias encontradas no site: 37
      [OK]   STZ TV                                     https://cdn.live.br1.jmvstream.com/webtv/AVJ-12952/playlis
      [OK]   TaberTV                                    https://5fc584f3f19c9.streamlock.net/tabertv/videotabertv/
      [OK]   TCM 10 HD                                  https://live.tcm10.com.br/tcm10hd/stream.m3u8
+     [OK]   Telecolor                                  https://cloud.livescast.com:19360/telecolor/telecolor.m3u8
      [OK]   Telesur                                    https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/pl
      [OK]   Telesur English                            https://mblenmain01.telesur.ultrabase.net/mblivev3/hd/play
      [OK]   Televisora de Oriente                      https://cloud.fastchannel.es/manifiest/hls/prog9/tvo.m3u8
@@ -149,7 +151,6 @@ Categorias encontradas no site: 37
      [--]   Peppa Pig Brasil                           parado         nao_e_m3u8
      [--]   PJ Masks Brasil                            parado         nao_e_m3u8
      [--]   RBATV                                      embed          https://player.jmvstream.com/l
-     [--]   Rede Brasil                                parado         http_500
      [--]   Rede Massa                                 youtube        <iframe src="https://www.youtu
      [--]   Rede Novo Tempo de Comunicação             parado         nao_e_m3u8
      [--]   RedeTV!                                    embed          https://geo.dailymotion.com/pl
@@ -161,7 +162,6 @@ Categorias encontradas no site: 37
      [--]   SBT RS                                     youtube        <iframe src="https://www.youtu
      [--]   Siembra TV                                 parado         http_404
      [--]   TAM TV                                     parado         erro_rede
-     [--]   Telecolor                                  parado         erro_rede
      [--]   Tigo Sports                                parado         erro_rede
      [--]   TNO Radio                                  parado         http_403
      [--]   TRT                                        parado         http_404
@@ -187,18 +187,16 @@ Categorias encontradas no site: 37
      [--]   WOW TV                                     parado         nao_e_m3u8
 
 [5/5] Reconciliando com a lista anterior...
-     ~ AGUARDANDO Rede Brasil  (falha 1/6)
-     ~ AGUARDANDO TV Brasil Oeste  (falha 1/6)
-     ~ AGUARDANDO Telecolor  (falha 1/6)
-     ~ AGUARDANDO TRT  (falha 1/6)
-     ~ AGUARDANDO Siembra TV  (falha 3/6)
-     ~ AGUARDANDO TV Arapuan  (falha 4/6)
+     ~ AGUARDANDO TV Brasil Oeste  (falha 2/6)
+     ~ AGUARDANDO TRT  (falha 2/6)
+     ~ AGUARDANDO Siembra TV  (falha 4/6)
+     ~ AGUARDANDO TV Arapuan  (falha 5/6)
 
 ==========================================================================
  LISTA GERADA: tvonlineaovivo.m3u
  Canais na lista .......... 76
  Novos .................... 0
- Mantidos ................. 70
+ Mantidos ................. 72
  Removidos (6 falhas) ..... 0
 
  Canais por categoria:
@@ -225,5 +223,5 @@ Categorias encontradas no site: 37
    Estilo de Vida         1
    Religioso Venezuela    1
 
- Tempo total: 151.1s
+ Tempo total: 123.8s
 ==========================================================================
