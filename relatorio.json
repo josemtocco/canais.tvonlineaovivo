@@ -1,15 +1,15 @@
 {
-  "atualizado": "2026-12-21 15:27:40",
+  "atualizado": "2026-12-22 00:40:34",
   "canais_no_site": 123,
-  "canais_tocando": 76,
-  "canais_sem_play": 40,
+  "canais_tocando": 72,
+  "canais_sem_play": 44,
   "youtube_embed_ignorados": 7,
-  "na_lista_final": 77,
-  "novos": 1,
-  "mantidos": 75,
-  "removidos": 0,
+  "na_lista_final": 76,
+  "novos": 0,
+  "mantidos": 72,
+  "removidos": 1,
   "por_categoria": {
-    "Geral Venezuela": 13,
+    "Geral Venezuela": 12,
     "Entretenimento Brasil": 8,
     "Religioso": 8,
     "Geral Brasil": 6,
@@ -32,5 +32,5 @@
     "Estilo de Vida": 1,
     "Religioso Venezuela": 1
   },
-  "duracao_segundos": 132.7
+  "duracao_segundos": 178.9
 }
