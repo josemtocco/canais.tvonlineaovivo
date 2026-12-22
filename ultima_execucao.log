@@ -1,6 +1,6 @@
 ==========================================================================
  TV ONLINE AO VIVO -> M3U para SS IPTV
- Inicio: 22/12/2026 00:37:35
+ Inicio: 22/12/2026 14:03:13
 ==========================================================================
 
 [1/5] Lendo as categorias do site...
@@ -179,7 +179,7 @@ Categorias encontradas no site: 37
      [--]   TV Mundo Maior                             parado         nao_e_m3u8
      [--]   TV Nordestina                              parado         nao_e_m3u8
      [--]   TV Notícia                                 parado         nao_e_m3u8
-     [--]   TV Padre Cicero                            parado         http_404
+     [--]   TV Padre Cicero                            parado         sem_segmentos
      [--]   TV Paraense                                parado         http_404
      [--]   TV Sim São Mateus                          parado         http_404
      [--]   TV Sul de Minas                            parado         http_404
@@ -187,18 +187,17 @@ Categorias encontradas no site: 37
      [--]   WOW TV                                     parado         nao_e_m3u8
 
 [5/5] Reconciliando com a lista anterior...
-     ~ AGUARDANDO TV Brasil Oeste  (falha 1/6)
-     ~ AGUARDANDO TV Câmara  (falha 1/6)
-     ~ AGUARDANDO TV Padre Cicero  (falha 1/6)
-     ~ AGUARDANDO Anzoategui TV  (falha 1/6)
-     - REMOVIDO  Siembra TV  (6 falhas seguidas)
+     ~ AGUARDANDO TV Brasil Oeste  (falha 2/6)
+     ~ AGUARDANDO TV Câmara  (falha 2/6)
+     ~ AGUARDANDO TV Padre Cicero  (falha 2/6)
+     ~ AGUARDANDO Anzoategui TV  (falha 2/6)
 
 ==========================================================================
  LISTA GERADA: tvonlineaovivo.m3u
  Canais na lista .......... 76
  Novos .................... 0
  Mantidos ................. 72
- Removidos (6 falhas) ..... 1
+ Removidos (6 falhas) ..... 0
 
  Canais por categoria:
    Geral Venezuela        12
@@ -224,5 +223,5 @@ Categorias encontradas no site: 37
    Estilo de Vida         1
    Religioso Venezuela    1
 
- Tempo total: 178.9s
+ Tempo total: 220.2s
 ==========================================================================
