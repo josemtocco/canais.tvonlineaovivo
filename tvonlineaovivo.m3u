@@ -1,5 +1,5 @@
 #EXTM3U
-#PLAYLIST:TV Online Ao Vivo — atualizado em 22/12/2026 23:11
+#PLAYLIST:TV Online Ao Vivo — atualizado em 23/12/2026 06:04
 #EXTINF:-1 tvg-id="Canal10" tvg-name="Canal 10" tvg-logo="" group-title="Geral" content-type="video",Canal 10
 https://5ca3e84a76d30.streamlock.net/tves/videotves/playlist.m3u8
 #EXTINF:-1 tvg-id="Unitv" tvg-name="UniTV" tvg-logo="" group-title="Geral" content-type="video",UniTV
@@ -42,6 +42,8 @@ https://59d39900ebfb8.streamlock.net/islatv/islatv/playlist.m3u8
 https://streamtv.latinamedios.com:3413/live/latinatvlive.m3u8
 #EXTINF:-1 tvg-id="Promartv" tvg-name="PromarTV" tvg-logo="" group-title="Geral Venezuela" content-type="video",PromarTV
 https://vcp.myplaytv.com/promar/promar/playlist.m3u8
+#EXTINF:-1 tvg-id="Siembratv" tvg-name="Siembra TV" tvg-logo="" group-title="Geral Venezuela" content-type="video",Siembra TV
+https://cloud2.streaminglivehd.com:1936/siembratv/siembratv/playlist.m3u8
 #EXTINF:-1 tvg-id="Somostv" tvg-name="Somos TV" tvg-logo="" group-title="Geral Venezuela" content-type="video",Somos TV
 https://vcp3.myplaytv.com/somostv/somostv/playlist.m3u8
 #EXTINF:-1 tvg-id="Telecolor" tvg-name="Telecolor" tvg-logo="" group-title="Geral Venezuela" content-type="video",Telecolor
