@@ -1,6 +1,6 @@
 ==========================================================================
  TV ONLINE AO VIVO -> M3U para SS IPTV
- Inicio: 24/12/2026 13:54:47
+ Inicio: 24/12/2026 22:56:31
 ==========================================================================
 
 [1/5] Lendo as categorias do site...
@@ -55,8 +55,8 @@ Categorias encontradas no site: 37
 
 [4/5] Testando se os links estao tocando...
 
-   TOCANDO ............ 75
-   NAO TOCANDO ........ 41  (contam falha)
+   TOCANDO ............ 73
+   NAO TOCANDO ........ 43  (contam falha)
    YOUTUBE/EMBED ...... 7  (nao tocam no SS IPTV, ignorados)
 
    --- canais OK ---
@@ -64,7 +64,6 @@ Categorias encontradas no site: 37
      [OK]   Anzoategui TV                              https://vcp2.myplaytv.com/anzoateguitv/anzoateguitv/playli
      [OK]   AWTV                                       https://awtv.nuvemplay.live/hls/stream.m3u8
      [OK]   BTA TV                                     https://cloud.fastchannel.es/manifiest/hls/prog9/btatv.m3u
-     [OK]   Canal 10                                   https://5ca3e84a76d30.streamlock.net/tves/videotves/playli
      [OK]   Canal 11 TuTV                              https://stream.giostreaming.app/canal11/canal11.m3u8
      [OK]   Canal 21 Tachira                           https://stmv2.voxtvhd.com.br/canal21/canal21/playlist.m3u8
      [OK]   Canal 3 Impresionante                      https://cloud2.streaminglivehd.com:2020/hls/8036/8036.m3u8
@@ -91,7 +90,6 @@ Categorias encontradas no site: 37
      [OK]   PromarTV                                   https://vcp.myplaytv.com/promar/promar/playlist.m3u8
      [OK]   Record                                     https://cdn.live.br1.jmvstream.com/w/LVW-10842/LVW10842_51
      [OK]   Record News                                https://stream.ads.ottera.tv/playlist.m3u8?network_id=5431
-     [OK]   Rede Brasil                                https://redebrasil.nuvemplay.live/hls/stream.m3u8
      [OK]   Rede Gospel                                https://redegospel-aovivo.nuvemplay.live/hls/stream.m3u8
      [OK]   Rede NGT                                   https://isaocorp.cloudecast.com/ngt/index.m3u8
      [OK]   Reforma TV                                 https://5bf8041cb3fed.streamlock.net/ReformaTV/ReformaTV/p
@@ -142,6 +140,7 @@ Categorias encontradas no site: 37
      [--]   Band                                       embed          https://beyond.spalla.io/playe
      [--]   Bluey Brasil                               parado         nao_e_m3u8
      [--]   Boa Vontade TV                             parado         nao_e_m3u8
+     [--]   Canal 10                                   parado         http_404
      [--]   Canal 26 TV IAP                            parado         erro_rede
      [--]   Canal Gov                                  parado         nao_e_m3u8
      [--]   CWB TV                                     parado         http_404
@@ -153,6 +152,7 @@ Categorias encontradas no site: 37
      [--]   Peppa Pig Brasil                           parado         nao_e_m3u8
      [--]   PJ Masks Brasil                            parado         nao_e_m3u8
      [--]   RBATV                                      embed          https://player.jmvstream.com/l
+     [--]   Rede Brasil                                parado         http_500
      [--]   Rede Massa                                 youtube        <iframe src="https://www.youtu
      [--]   Rede Novo Tempo de Comunicação             parado         nao_e_m3u8
      [--]   RedeTV!                                    embed          https://geo.dailymotion.com/pl
@@ -187,14 +187,16 @@ Categorias encontradas no site: 37
      [--]   WOW TV                                     parado         nao_e_m3u8
 
 [5/5] Reconciliando com a lista anterior...
-     ~ AGUARDANDO TV Brasil Oeste  (falha 1/6)
-     ~ AGUARDANDO TVNBN  (falha 2/6)
+     ~ AGUARDANDO Rede Brasil  (falha 1/6)
+     ~ AGUARDANDO Canal 10  (falha 1/6)
+     ~ AGUARDANDO TV Brasil Oeste  (falha 2/6)
+     ~ AGUARDANDO TVNBN  (falha 3/6)
 
 ==========================================================================
  LISTA GERADA: tvonlineaovivo.m3u
  Canais na lista .......... 77
  Novos .................... 0
- Mantidos ................. 75
+ Mantidos ................. 73
  Removidos (6 falhas) ..... 0
 
  Canais por categoria:
@@ -221,5 +223,5 @@ Categorias encontradas no site: 37
    Estilo de Vida         1
    Religioso Venezuela    1
 
- Tempo total: 128.0s
+ Tempo total: 133.3s
 ==========================================================================
