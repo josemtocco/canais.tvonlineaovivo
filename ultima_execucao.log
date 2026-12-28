@@ -1,6 +1,6 @@
 ==========================================================================
  TV ONLINE AO VIVO -> M3U para SS IPTV
- Inicio: 27/12/2026 22:17:22
+ Inicio: 28/12/2026 06:38:11
 ==========================================================================
 
 [1/5] Lendo as categorias do site...
@@ -21,16 +21,16 @@ Categorias encontradas no site: 37
    noticias/brazil-noticias           paginas=2   canais=19
    educacao                           paginas=2   canais=8
    educacao/brazil-educacao           paginas=2   canais=8
-   entretenimento                     paginas=2   canais=17
-   entretenimento/brazil-entretenimento paginas=2   canais=17
-   geral                              paginas=2   canais=18
+   entretenimento                     paginas=2   canais=18
+   entretenimento/brazil-entretenimento paginas=2   canais=18
+   geral                              paginas=2   canais=17
    geral/brazil-geral                 paginas=2   canais=18
    legislativo                        paginas=2   canais=11
    musica                             paginas=2   canais=6
    religioso                          paginas=2   canais=19
    cultura/ethiopia                   paginas=2   canais=4
    entretenimento/venezuela           paginas=2   canais=4
-   geral/el-salvador                  paginas=2   canais=11
+   geral/el-salvador                  paginas=2   canais=10
    geral/venezuela-geral              paginas=2   canais=19
    geral/angola                       paginas=2   canais=4
    legislativo/el-salvador-legislativo paginas=2   canais=4
@@ -55,8 +55,8 @@ Categorias encontradas no site: 37
 
 [4/5] Testando se os links estao tocando...
 
-   TOCANDO ............ 73
-   NAO TOCANDO ........ 43  (contam falha)
+   TOCANDO ............ 71
+   NAO TOCANDO ........ 45  (contam falha)
    YOUTUBE/EMBED ...... 7  (nao tocam no SS IPTV, ignorados)
 
    --- canais OK ---
@@ -107,9 +107,7 @@ Categorias encontradas no site: 37
      [OK]   Televisora de Oriente                      https://cloud.fastchannel.es/manifiest/hls/prog9/tvo.m3u8
      [OK]   TRT                                        https://vcp12.myplaytv.com/trt/trt/playlist.m3u8
      [OK]   TV Aldeia                                  https://stmv1.samcast.com.br/giovane7843/giovane7843/playl
-     [OK]   TV Brasil Oeste                            https://5ad482a77183d.streamlock.net/operacaotbomt.com/ope
      [OK]   TV Brusque                                 https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.
-     [OK]   TV Câmara                                  https://stream3.camara.gov.br/tv1/manifest.m3u8
      [OK]   TV CRET                                    https://radiocret.net:8082/hls/tvcret.m3u8
      [OK]   TV Curuça                                  https://stmv1.srvif.com/tvcurucasp/tvcurucasp/playlist.m3u
      [OK]   TVE RS                                     https://streaming.procergs.com.br:8443/tve/stve/playlist.m
@@ -170,7 +168,9 @@ Categorias encontradas no site: 37
      [--]   TV Aparecida                               parado         nao_e_m3u8
      [--]   TV Arapuan                                 parado         http_404
      [--]   TV Assembleia Minas Gerais                 parado         nao_e_m3u8
+     [--]   TV Brasil Oeste                            parado         http_403
      [--]   TVCa                                       parado         erro_rede
+     [--]   TV Câmara                                  parado         erro_rede
      [--]   TV Câmara Porto Alegre                     parado         nao_e_m3u8
      [--]   TV Canção Nova                             parado         nao_e_m3u8
      [--]   TV do Povo                                 parado         http_403
@@ -182,31 +182,33 @@ Categorias encontradas no site: 37
      [--]   TV Paraense                                parado         http_404
      [--]   TV Sim São Mateus                          parado         http_404
      [--]   TV Sul de Minas                            parado         http_404
-     [--]   TV Thathi SBT                              parado         nao_e_m3u8
+     [--]   TV Thathi SBT                              parado         http_429
      [--]   TV Zoom                                    parado         http_404
      [--]   WOW TV                                     parado         nao_e_m3u8
 
 [5/5] Reconciliando com a lista anterior...
-     ~ AGUARDANDO Canal 10  (falha 3/6)
-     ~ AGUARDANDO TV Zoom  (falha 4/6)
+     ~ AGUARDANDO TV Brasil Oeste  (falha 1/6)
+     ~ AGUARDANDO TV Câmara  (falha 1/6)
+     ~ AGUARDANDO Canal 10  (falha 4/6)
+     ~ AGUARDANDO TV Zoom  (falha 5/6)
 
 ==========================================================================
  LISTA GERADA: tvonlineaovivo.m3u
  Canais na lista .......... 75
  Novos .................... 0
- Mantidos ................. 73
+ Mantidos ................. 71
  Removidos (6 falhas) ..... 0
 
  Canais por categoria:
    Geral Venezuela        12
-   Entretenimento Brasil  8
+   Entretenimento Brasil  9
    Religioso              8
    Geral El Salvador      6
    Cultura Brasil         5
    Notícias Brasil        5
    Geral Brasil           5
    Religioso El Salvador  5
-   Animação Brasil        3
+   Animação Brasil        2
    Educação Brasil        2
    Geral                  2
    Legislativo            2
@@ -221,5 +223,5 @@ Categorias encontradas no site: 37
    Estilo de Vida         1
    Religioso Venezuela    1
 
- Tempo total: 127.7s
+ Tempo total: 181.7s
 ==========================================================================
