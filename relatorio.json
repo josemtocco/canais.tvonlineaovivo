@@ -1,12 +1,12 @@
 {
-  "atualizado": "2026-12-28 22:31:35",
+  "atualizado": "2026-12-29 07:12:15",
   "canais_no_site": 123,
-  "canais_tocando": 73,
-  "canais_sem_play": 43,
+  "canais_tocando": 69,
+  "canais_sem_play": 47,
   "youtube_embed_ignorados": 7,
   "na_lista_final": 76,
-  "novos": 1,
-  "mantidos": 72,
+  "novos": 0,
+  "mantidos": 69,
   "removidos": 0,
   "por_categoria": {
     "Geral Venezuela": 12,
@@ -32,5 +32,5 @@
     "Estilo de Vida": 1,
     "Religioso Venezuela": 1
   },
-  "duracao_segundos": 139.4
+  "duracao_segundos": 167.8
 }
