@@ -1,6 +1,6 @@
 ==========================================================================
  TV ONLINE AO VIVO -> M3U para SS IPTV
- Inicio: 30/12/2026 06:30:56
+ Inicio: 30/12/2026 19:33:27
 ==========================================================================
 
 [1/5] Lendo as categorias do site...
@@ -55,8 +55,8 @@ Categorias encontradas no site: 37
 
 [4/5] Testando se os links estao tocando...
 
-   TOCANDO ............ 72
-   NAO TOCANDO ........ 44  (contam falha)
+   TOCANDO ............ 76
+   NAO TOCANDO ........ 40  (contam falha)
    YOUTUBE/EMBED ...... 7  (nao tocam no SS IPTV, ignorados)
 
    --- canais OK ---
@@ -64,6 +64,7 @@ Categorias encontradas no site: 37
      [OK]   Anzoategui TV                              https://vcp2.myplaytv.com/anzoateguitv/anzoateguitv/playli
      [OK]   AWTV                                       https://awtv.nuvemplay.live/hls/stream.m3u8
      [OK]   BTA TV                                     https://cloud.fastchannel.es/manifiest/hls/prog9/btatv.m3u
+     [OK]   Canal 10                                   https://5ca3e84a76d30.streamlock.net/tves/videotves/playli
      [OK]   Canal 11 TuTV                              https://stream.giostreaming.app/canal11/canal11.m3u8
      [OK]   Canal 21 Tachira                           https://stmv2.voxtvhd.com.br/canal21/canal21/playlist.m3u8
      [OK]   Canal 3 Impresionante                      https://cloud2.streaminglivehd.com:2020/hls/8036/8036.m3u8
@@ -98,8 +99,10 @@ Categorias encontradas no site: 37
      [OK]   RTV Canal 57                               https://stream.giostreaming.app/rtvcanal57/rtvcanal57.m3u8
      [OK]   SBT                                        https://video05.logicahost.com.br/tvguajara/tvguajara/play
      [OK]   Siembra TV                                 https://cloud2.streaminglivehd.com:1936/siembratv/siembrat
+     [OK]   Somos TV                                   https://vcp3.myplaytv.com/somostv/somostv/playlist.m3u8
      [OK]   STZ TV                                     https://cdn.live.br1.jmvstream.com/webtv/AVJ-12952/playlis
      [OK]   TaberTV                                    https://5fc584f3f19c9.streamlock.net/tabertv/videotabertv/
+     [OK]   Telecolor                                  https://cloud.livescast.com:19360/telecolor/telecolor.m3u8
      [OK]   Telesur                                    https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/pl
      [OK]   Telesur English                            https://mblenmain01.telesur.ultrabase.net/mblivev3/hd/play
      [OK]   Televisora de Oriente                      https://cloud.fastchannel.es/manifiest/hls/prog9/tvo.m3u8
@@ -116,6 +119,7 @@ Categorias encontradas no site: 37
      [OK]   TVídeoNews                                 https://video01.logicahost.com.br/tvideonews/tvideonews/pl
      [OK]   TV Leon de Juda                            https://6110f70ea8d0e.streamlock.net/1838/1838/playlist.m3
      [OK]   TV Life America                            https://streaming.cloudecast.com/hls/tvlifeamerica/index.m
+     [OK]   TV Mais Maricá                             https://5cf4a2c2512a2.streamlock.net/tvmaismarica/tvmaisma
      [OK]   TV Marajoara                               https://tv02.zas.media:1936/tvmarajoara/tvmarajoara/playli
      [OK]   TV Metropole                               https://cdn-fundacao-2110.ciclano.io:1443/fundacao-2110/fu
      [OK]   TVNBN                                      https://cdn.jmvstream.com/w/LVW-8410/LVW8410_uiZOVm6vz1/pl
@@ -139,7 +143,6 @@ Categorias encontradas no site: 37
      [--]   Band                                       embed          https://beyond.spalla.io/playe
      [--]   Bluey Brasil                               parado         nao_e_m3u8
      [--]   Boa Vontade TV                             parado         nao_e_m3u8
-     [--]   Canal 10                                   parado         http_404
      [--]   Canal 26 TV IAP                            parado         erro_rede
      [--]   Canal Gov                                  parado         nao_e_m3u8
      [--]   CWB TV                                     parado         http_404
@@ -160,10 +163,8 @@ Categorias encontradas no site: 37
      [--]   SBT RIBEIRÃO PRETO                         parado         nao_e_m3u8
      [--]   SBT Rio                                    youtube        <iframe     width="1280"     h
      [--]   SBT RS                                     youtube        <iframe src="https://www.youtu
-     [--]   Somos TV                                   parado         http_404
      [--]   TAM TV                                     parado         erro_rede
      [--]   TCM 10 HD                                  parado         erro_rede
-     [--]   Telecolor                                  parado         http_404
      [--]   Tigo Sports                                parado         erro_rede
      [--]   TNO Radio                                  parado         http_403
      [--]   TV A Folha                                 parado         sem_segmentos
@@ -176,7 +177,6 @@ Categorias encontradas no site: 37
      [--]   TV do Povo                                 parado         http_403
      [--]   TV Encontro das Aguas                      parado         http_403
      [--]   TV Justiça                                 parado         nao_e_m3u8
-     [--]   TV Mais Maricá                             parado         http_404
      [--]   TV Mundo Maior                             parado         nao_e_m3u8
      [--]   TV Nordestina                              parado         nao_e_m3u8
      [--]   TV Notícia                                 parado         nao_e_m3u8
@@ -187,20 +187,18 @@ Categorias encontradas no site: 37
      [--]   WOW TV                                     parado         nao_e_m3u8
 
 [5/5] Reconciliando com a lista anterior...
-     ~ AGUARDANDO TV Mais Maricá  (falha 1/6)
-     ~ AGUARDANDO Canal 10  (falha 1/6)
-     ~ AGUARDANDO TCM 10 HD  (falha 2/6)
-     ~ AGUARDANDO Telecolor  (falha 2/6)
+     + NOVO .... Somos TV
+     ~ AGUARDANDO TCM 10 HD  (falha 3/6)
 
 ==========================================================================
  LISTA GERADA: tvonlineaovivo.m3u
- Canais na lista .......... 76
- Novos .................... 0
- Mantidos ................. 72
+ Canais na lista .......... 77
+ Novos .................... 1
+ Mantidos ................. 75
  Removidos (6 falhas) ..... 0
 
  Canais por categoria:
-   Geral Venezuela        12
+   Geral Venezuela        13
    Entretenimento Brasil  8
    Religioso              8
    Geral Brasil           6
@@ -223,5 +221,5 @@ Categorias encontradas no site: 37
    Estilo de Vida         1
    Religioso Venezuela    1
 
- Tempo total: 137.3s
+ Tempo total: 131.2s
 ==========================================================================
