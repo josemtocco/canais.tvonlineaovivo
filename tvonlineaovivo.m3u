@@ -1,5 +1,5 @@
 #EXTM3U
-#PLAYLIST:TV Online Ao Vivo — atualizado em 01/01/2027 06:58
+#PLAYLIST:TV Online Ao Vivo — atualizado em 01/01/2027 19:55
 #EXTINF:-1 tvg-id="Canal10" tvg-name="Canal 10" tvg-logo="" group-title="Geral" content-type="video",Canal 10
 https://5ca3e84a76d30.streamlock.net/tves/videotves/playlist.m3u8
 #EXTINF:-1 tvg-id="Unitv" tvg-name="UniTV" tvg-logo="" group-title="Geral" content-type="video",UniTV
@@ -78,8 +78,6 @@ https://5c483b9d1019c.streamlock.net/8054/8054/playlist.m3u8
 https://stmv1.srvsite.com/ely/ely/playlist.m3u8
 #EXTINF:-1 tvg-id="Loading" tvg-name="Loading" tvg-logo="" group-title="Entretenimento Brasil" content-type="video",Loading
 https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8
-#EXTINF:-1 tvg-id="Record" tvg-name="Record" tvg-logo="" group-title="Entretenimento Brasil" content-type="video",Record
-https://cdn.live.br1.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/playlist.m3u8
 #EXTINF:-1 tvg-id="Redebrasil" tvg-name="Rede Brasil" tvg-logo="" group-title="Entretenimento Brasil" content-type="video",Rede Brasil
 https://redebrasil.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="Redengt" tvg-name="Rede NGT" tvg-logo="" group-title="Entretenimento Brasil" content-type="video",Rede NGT
@@ -96,6 +94,8 @@ https://vod2live.univtec.com/manifest/89290956-94ab-4950-accb-a54bbd7e176f.m3u8
 https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
 #EXTINF:-1 tvg-id="Geekdot" tvg-name="Geekdot" tvg-logo="" group-title="Animação Brasil" content-type="video",Geekdot
 https://stream.ichibantv.com:3764/hybrid/play.m3u8
+#EXTINF:-1 tvg-id="Record" tvg-name="Record" tvg-logo="" group-title="Animação Brasil" content-type="video",Record
+https://cdn.live.br1.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/playlist.m3u8
 #EXTINF:-1 tvg-id="Tvnbn" tvg-name="TVNBN" tvg-logo="" group-title="Animação Brasil" content-type="video",TVNBN
 https://cdn.jmvstream.com/w/LVW-8410/LVW8410_uiZOVm6vz1/playlist.m3u8
 #EXTINF:-1 tvg-id="Btatv" tvg-name="BTA TV" tvg-logo="" group-title="Música" content-type="video",BTA TV

@@ -1,23 +1,23 @@
 {
-  "atualizado": "2027-01-01 06:58:54",
+  "atualizado": "2027-01-01 19:55:27",
   "canais_no_site": 123,
-  "canais_tocando": 71,
-  "canais_sem_play": 45,
+  "canais_tocando": 74,
+  "canais_sem_play": 42,
   "youtube_embed_ignorados": 7,
   "na_lista_final": 77,
   "novos": 0,
-  "mantidos": 71,
+  "mantidos": 74,
   "removidos": 0,
   "por_categoria": {
     "Geral Venezuela": 13,
-    "Entretenimento Brasil": 9,
+    "Entretenimento Brasil": 8,
     "Religioso": 8,
     "Geral Brasil": 6,
     "Geral El Salvador": 6,
     "Cultura Brasil": 5,
     "Notícias Brasil": 5,
     "Religioso El Salvador": 5,
-    "Animação Brasil": 2,
+    "Animação Brasil": 3,
     "Educação Brasil": 2,
     "Geral": 2,
     "Legislativo": 2,
@@ -32,5 +32,5 @@
     "Estilo de Vida": 1,
     "Religioso Venezuela": 1
   },
-  "duracao_segundos": 128.2
+  "duracao_segundos": 139.0
 }
