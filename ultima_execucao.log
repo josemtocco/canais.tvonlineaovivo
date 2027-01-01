@@ -1,6 +1,6 @@
 ==========================================================================
  TV ONLINE AO VIVO -> M3U para SS IPTV
- Inicio: 31/12/2026 19:51:47
+ Inicio: 01/01/2027 06:56:45
 ==========================================================================
 
 [1/5] Lendo as categorias do site...
@@ -21,16 +21,16 @@ Categorias encontradas no site: 37
    noticias/brazil-noticias           paginas=2   canais=19
    educacao                           paginas=2   canais=8
    educacao/brazil-educacao           paginas=2   canais=8
-   entretenimento                     paginas=2   canais=17
-   entretenimento/brazil-entretenimento paginas=2   canais=17
-   geral                              paginas=2   canais=18
+   entretenimento                     paginas=2   canais=18
+   entretenimento/brazil-entretenimento paginas=2   canais=18
+   geral                              paginas=2   canais=17
    geral/brazil-geral                 paginas=2   canais=18
    legislativo                        paginas=2   canais=11
    musica                             paginas=2   canais=6
    religioso                          paginas=2   canais=19
    cultura/ethiopia                   paginas=2   canais=4
    entretenimento/venezuela           paginas=2   canais=4
-   geral/el-salvador                  paginas=2   canais=11
+   geral/el-salvador                  paginas=2   canais=10
    geral/venezuela-geral              paginas=2   canais=19
    geral/angola                       paginas=2   canais=4
    legislativo/el-salvador-legislativo paginas=2   canais=4
@@ -55,8 +55,8 @@ Categorias encontradas no site: 37
 
 [4/5] Testando se os links estao tocando...
 
-   TOCANDO ............ 73
-   NAO TOCANDO ........ 43  (contam falha)
+   TOCANDO ............ 71
+   NAO TOCANDO ........ 45  (contam falha)
    YOUTUBE/EMBED ...... 7  (nao tocam no SS IPTV, ignorados)
 
    --- canais OK ---
@@ -76,7 +76,6 @@ Categorias encontradas no site: 37
      [OK]   Geekdot                                    https://stream.ichibantv.com:3764/hybrid/play.m3u8
      [OK]   Gospel Cartoon                             https://stmv1.srvif.com/gospelcartoon/gospelcartoon/playli
      [OK]   Isla TV                                    https://59d39900ebfb8.streamlock.net/islatv/islatv/playlis
-     [OK]   ISTV                                       https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.
      [OK]   Josue TV                                   https://videoserver.tmcreativos.com:19360/abbftuhxxs/abbft
      [OK]   KK TV                                      https://w1.manasat.com/ktv-angola/smil:ktv-angola.smil/pla
      [OK]   Latina TV                                  https://streamtv.latinamedios.com:3413/live/latinatvlive.m
@@ -104,10 +103,9 @@ Categorias encontradas no site: 37
      [OK]   Telesur                                    https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/pl
      [OK]   Telesur English                            https://mblenmain01.telesur.ultrabase.net/mblivev3/hd/play
      [OK]   Televisora de Oriente                      https://cloud.fastchannel.es/manifiest/hls/prog9/tvo.m3u8
-     [OK]   TRT                                        https://vcp12.myplaytv.com/trt/trt/playlist.m3u8
      [OK]   TV Aldeia                                  https://stmv1.samcast.com.br/giovane7843/giovane7843/playl
      [OK]   TV Arapuan                                 https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_
-     [OK]   TV Brasil Oeste                            https://5ad482a77183d.streamlock.net/operacaotbomt.com/ope
+     [OK]   TV Brusque                                 https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.
      [OK]   TV Câmara                                  https://stream3.camara.gov.br/tv1/manifest.m3u8
      [OK]   TV CRET                                    https://radiocret.net:8082/hls/tvcret.m3u8
      [OK]   TV Curuça                                  https://stmv1.srvif.com/tvcurucasp/tvcurucasp/playlist.m3u
@@ -146,6 +144,7 @@ Categorias encontradas no site: 37
      [--]   CWB TV                                     parado         http_404
      [--]   DiaTV                                      parado         nao_e_m3u8
      [--]   Diva Depressão                             parado         nao_e_m3u8
+     [--]   ISTV                                       parado         http_403
      [--]   KpopTV Play                                parado         erro_rede
      [--]   NickOnline                                 parado         erro_rede
      [--]   Novo Tempo                                 parado         erro_rede
@@ -166,11 +165,12 @@ Categorias encontradas no site: 37
      [--]   TAM TV                                     parado         erro_rede
      [--]   Tigo Sports                                parado         erro_rede
      [--]   TNO Radio                                  parado         http_403
+     [--]   TRT                                        parado         http_404
      [--]   TV A Folha                                 parado         http_404
      [--]   TV ALERJ                                   parado         nao_e_m3u8
      [--]   TV Aparecida                               parado         nao_e_m3u8
      [--]   TV Assembleia Minas Gerais                 parado         nao_e_m3u8
-     [--]   TV Brusque                                 parado         http_404
+     [--]   TV Brasil Oeste                            parado         http_403
      [--]   TVCa                                       parado         erro_rede
      [--]   TV Câmara Porto Alegre                     parado         nao_e_m3u8
      [--]   TV Canção Nova                             parado         nao_e_m3u8
@@ -187,28 +187,30 @@ Categorias encontradas no site: 37
      [--]   WOW TV                                     parado         nao_e_m3u8
 
 [5/5] Reconciliando com a lista anterior...
-     ~ AGUARDANDO TV Brusque  (falha 1/6)
-     ~ AGUARDANDO Somos TV  (falha 1/6)
-     ~ AGUARDANDO Canal 10  (falha 2/6)
-     ~ AGUARDANDO Siembra TV  (falha 2/6)
+     ~ AGUARDANDO ISTV  (falha 1/6)
+     ~ AGUARDANDO TV Brasil Oeste  (falha 1/6)
+     ~ AGUARDANDO TRT  (falha 1/6)
+     ~ AGUARDANDO Somos TV  (falha 2/6)
+     ~ AGUARDANDO Canal 10  (falha 3/6)
+     ~ AGUARDANDO Siembra TV  (falha 3/6)
 
 ==========================================================================
  LISTA GERADA: tvonlineaovivo.m3u
  Canais na lista .......... 77
  Novos .................... 0
- Mantidos ................. 73
+ Mantidos ................. 71
  Removidos (6 falhas) ..... 0
 
  Canais por categoria:
    Geral Venezuela        13
-   Entretenimento Brasil  8
+   Entretenimento Brasil  9
    Religioso              8
    Geral Brasil           6
    Geral El Salvador      6
    Cultura Brasil         5
    Notícias Brasil        5
    Religioso El Salvador  5
-   Animação Brasil        3
+   Animação Brasil        2
    Educação Brasil        2
    Geral                  2
    Legislativo            2
@@ -223,5 +225,5 @@ Categorias encontradas no site: 37
    Estilo de Vida         1
    Religioso Venezuela    1
 
- Tempo total: 129.1s
+ Tempo total: 128.2s
 ==========================================================================
