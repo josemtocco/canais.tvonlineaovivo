@@ -1,6 +1,6 @@
 ==========================================================================
  TV ONLINE AO VIVO -> M3U para SS IPTV
- Inicio: 01/01/2027 19:53:08
+ Inicio: 02/01/2027 06:19:24
 ==========================================================================
 
 [1/5] Lendo as categorias do site...
@@ -64,7 +64,6 @@ Categorias encontradas no site: 37
      [OK]   Anzoategui TV                              https://vcp2.myplaytv.com/anzoateguitv/anzoateguitv/playli
      [OK]   AWTV                                       https://awtv.nuvemplay.live/hls/stream.m3u8
      [OK]   BTA TV                                     https://cloud.fastchannel.es/manifiest/hls/prog9/btatv.m3u
-     [OK]   Canal 10                                   https://5ca3e84a76d30.streamlock.net/tves/videotves/playli
      [OK]   Canal 11 TuTV                              https://stream.giostreaming.app/canal11/canal11.m3u8
      [OK]   Canal 21 Tachira                           https://stmv2.voxtvhd.com.br/canal21/canal21/playlist.m3u8
      [OK]   Canal 3 Impresionante                      https://cloud2.streaminglivehd.com:2020/hls/8036/8036.m3u8
@@ -133,6 +132,7 @@ Categorias encontradas no site: 37
      [OK]   UN24                                       https://59d39900ebfb8.streamlock.net/untv-720/untv-720/pla
      [OK]   UNISUL TV                                  https://sitetv.brasilstream.com.br/hls/sitetv/index.m3u8?t
      [OK]   UniTV                                      https://vcp6.myplaytv.com/unitv/unitv/playlist.m3u8
+     [OK]   Vale TV                                    https://59d39900ebfb8.streamlock.net/valetv_480/valetv_480
      [OK]   Venevision Internacional                   https://vod2live.univtec.com/manifest/4c41c0d8-e2e4-43cc-b
 
    --- canais com problema ---
@@ -141,6 +141,7 @@ Categorias encontradas no site: 37
      [--]   Band                                       embed          https://beyond.spalla.io/playe
      [--]   Bluey Brasil                               parado         nao_e_m3u8
      [--]   Boa Vontade TV                             parado         nao_e_m3u8
+     [--]   Canal 10                                   parado         http_404
      [--]   Canal 26 TV IAP                            parado         erro_rede
      [--]   Canal Gov                                  parado         nao_e_m3u8
      [--]   CWB TV                                     parado         http_404
@@ -183,13 +184,12 @@ Categorias encontradas no site: 37
      [--]   TV Sim São Mateus                          parado         http_404
      [--]   TV Sul de Minas                            parado         http_404
      [--]   TV Thathi SBT                              parado         nao_e_m3u8
-     [--]   Vale TV                                    parado         http_404
      [--]   WOW TV                                     parado         nao_e_m3u8
 
 [5/5] Reconciliando com a lista anterior...
-     ~ AGUARDANDO Vale TV  (falha 1/6)
-     ~ AGUARDANDO TV Brasil Oeste  (falha 2/6)
-     ~ AGUARDANDO Somos TV  (falha 3/6)
+     ~ AGUARDANDO Canal 10  (falha 1/6)
+     ~ AGUARDANDO TV Brasil Oeste  (falha 3/6)
+     ~ AGUARDANDO Somos TV  (falha 4/6)
 
 ==========================================================================
  LISTA GERADA: tvonlineaovivo.m3u
@@ -222,5 +222,5 @@ Categorias encontradas no site: 37
    Estilo de Vida         1
    Religioso Venezuela    1
 
- Tempo total: 139.0s
+ Tempo total: 132.4s
 ==========================================================================
